@@ -1,0 +1,11 @@
+# models/staging/sources.yml
+version: 2
+sources:
+  - name: raw
+    database: gdgmedan2026   # replaced with actual project ID
+    schema: cymbal_pets              # replaced with actual dataset
+    tables:
+      - name: orders
+        description: "Raw orders table"
+      - name: order_items
+        description: "Raw order_items table"

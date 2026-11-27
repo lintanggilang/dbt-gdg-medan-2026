@@ -1,0 +1,9 @@
+name: aov_analysis
+version: '1.0'
+config-version: 2
+profile: aov_profile
+model-paths: ["models"]
+analysis-paths: []
+test-paths: []
+seed-paths: []
+macro-paths: []

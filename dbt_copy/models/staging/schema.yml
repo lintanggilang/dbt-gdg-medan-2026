@@ -1,0 +1,18 @@
+# models/staging/schema.yml
+version: 2
+models:
+  - name: stg_orders
+    description: "Staging model for orders"
+    columns:
+      - name: order_id
+        description: "Primary key for an order"
+        tests:
+          - unique
+          - not_null
+  - name: stg_order_items
+    description: "Staging model for order_items"
+    columns:
+      - name: order_id
+        description: "Foreign key to orders"
+        tests:
+          - not_null

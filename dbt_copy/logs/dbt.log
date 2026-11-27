@@ -1,0 +1,1897 @@
+[0m01:45:12.682840 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FEDEF12E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FEE17B3ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FEE17B39D0>]}
+
+
+============================== 01:45:14.098829 | 6a5f0537-b2fe-4f4f-9289-86ca687be435 ==============================
+[0m01:45:14.098829 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m01:45:14.100484 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m01:45:14.170600 [debug] [MainThread]: Tracking: tracking
+[0m01:45:14.302062 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m01:45:14.303120 [info ] [MainThread]: python version: 3.13.1
+[0m01:45:14.303983 [info ] [MainThread]: python path: D:\Gilang\kelas\Google\GDG2026\.venv\Scripts\python.exe
+[0m01:45:14.305079 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m01:45:14.310888 [info ] [MainThread]: Using profiles dir at D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt
+[0m01:45:14.316513 [info ] [MainThread]: Using profiles.yml file at D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\profiles.yml
+[0m01:45:14.318062 [info ] [MainThread]: Using dbt_project.yml file at D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\dbt_project.yml
+[0m01:45:14.687574 [info ] [MainThread]: Configuration:
+[0m01:45:14.688945 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m01:45:14.689939 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m01:45:14.691061 [info ] [MainThread]: Required dependencies:
+[0m01:45:14.691925 [debug] [MainThread]: Executing "git --help"
+[0m01:45:14.838685 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m01:45:14.840078 [debug] [MainThread]: STDERR: "b''"
+[0m01:45:14.840831 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m01:45:14.841712 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m01:45:14.842867 [info ] [MainThread]: [31m1 check failed:[0m
+[0m01:45:14.843629 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Could not find profile named 'aov_profile'
+
+
+[0m01:45:14.854286 [debug] [MainThread]: Command `dbt debug` failed at 01:45:14.853968 after 3.05 seconds
+[0m01:45:14.854974 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FEDF662B10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FEE1A14950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FEE1966690>]}
+[0m01:45:14.855610 [debug] [MainThread]: Flushing usage events
+[0m01:45:17.270236 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:46:49.524934 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F1F442E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F21CCFED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F21CCF9D0>]}
+
+
+============================== 01:46:49.554032 | 445011e3-2f8a-494d-8ade-6a618946df66 ==============================
+[0m01:46:49.554032 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m01:46:49.560256 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m01:46:49.563778 [debug] [MainThread]: Tracking: tracking
+[0m01:46:49.750589 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m01:46:49.753106 [info ] [MainThread]: python version: 3.13.1
+[0m01:46:49.754429 [info ] [MainThread]: python path: D:\Gilang\kelas\Google\GDG2026\.venv\Scripts\python.exe
+[0m01:46:49.756221 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m01:46:55.293802 [info ] [MainThread]: Using profiles dir at D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt
+[0m01:46:55.296164 [info ] [MainThread]: Using profiles.yml file at D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\profiles.yml
+[0m01:46:55.297665 [info ] [MainThread]: Using dbt_project.yml file at D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\dbt_project.yml
+[0m01:46:55.299194 [info ] [MainThread]: adapter type: bigquery
+[0m01:46:55.300782 [info ] [MainThread]: adapter version: 1.12.4
+[0m01:46:55.819440 [info ] [MainThread]: Configuration:
+[0m01:46:55.822683 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m01:46:55.824386 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m01:46:55.826087 [info ] [MainThread]: Required dependencies:
+[0m01:46:55.827529 [debug] [MainThread]: Executing "git --help"
+[0m01:46:56.438984 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m01:46:56.441029 [debug] [MainThread]: STDERR: "b''"
+[0m01:46:56.443095 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m01:46:56.446411 [info ] [MainThread]: Connection:
+[0m01:46:56.448565 [info ] [MainThread]:   method: oauth
+[0m01:46:56.449895 [info ] [MainThread]:   database: gdgmedan2026
+[0m01:46:56.452847 [info ] [MainThread]:   execution_project: gdgmedan2026
+[0m01:46:56.457141 [info ] [MainThread]:   schema: cymbal_pets
+[0m01:46:56.459740 [info ] [MainThread]:   location: US
+[0m01:46:56.462887 [info ] [MainThread]:   priority: None
+[0m01:46:56.465512 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m01:46:56.471038 [info ] [MainThread]:   reservation: None
+[0m01:46:56.472953 [info ] [MainThread]:   impersonate_service_account: None
+[0m01:46:56.475877 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m01:46:56.485137 [info ] [MainThread]:   job_retries: 1
+[0m01:46:56.487418 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m01:46:56.516321 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m01:46:56.557176 [info ] [MainThread]:   job_link_info_level_log: False
+[0m01:46:56.558843 [info ] [MainThread]:   timeout_seconds: 300
+[0m01:46:56.568610 [info ] [MainThread]:   client_id: None
+[0m01:46:56.573333 [info ] [MainThread]:   token_uri: None
+[0m01:46:56.575125 [info ] [MainThread]:   compute_region: None
+[0m01:46:56.576887 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m01:46:56.590830 [info ] [MainThread]:   gcs_bucket: None
+[0m01:46:56.592957 [info ] [MainThread]:   dataproc_batch: None
+[0m01:46:56.600153 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m01:46:59.280603 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m01:46:59.281708 [debug] [MainThread]: On debug: select 1 as id
+[0m01:46:59.282680 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:47:08.119881 [debug] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:0e2e42fe-33a7-45ea-8ff5-a6c5fd307e35&page=queryresults
+[0m01:47:08.732012 [debug] [MainThread]: SQL status: OK in 0.606 seconds
+[0m01:47:09.510841 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m01:47:09.512472 [info ] [MainThread]: [32mAll checks passed![0m
+[0m01:47:09.516157 [debug] [MainThread]: Command `dbt debug` succeeded at 01:47:09.515749 after 20.98 seconds
+[0m01:47:09.519975 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m01:47:09.525207 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F33580180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F336ACCB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026F3352BDF0>]}
+[0m01:47:09.526940 [debug] [MainThread]: Flushing usage events
+[0m01:47:11.972979 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:48:05.424927 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000258B8532E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000258BADD3ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000258BADD39D0>]}
+
+
+============================== 01:48:05.456407 | 2fb5b55e-1540-4db1-b9d5-cf522e54b63a ==============================
+[0m01:48:05.456407 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m01:48:05.460085 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt parse', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m01:48:05.462798 [debug] [MainThread]: Tracking: tracking
+[0m01:48:08.054212 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2fb5b55e-1540-4db1-b9d5-cf522e54b63a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000258B8C82B10>]}
+[0m01:48:08.146974 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2fb5b55e-1540-4db1-b9d5-cf522e54b63a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000258CC5C06B0>]}
+[0m01:48:08.147948 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m01:48:08.906904 [debug] [MainThread]: checksum: 88f1311236cf084cc998144e0fed4f78b9f08d88e369fec3630e2f2ccb4646d2, vars: {}, profile: aov_profile, target: dev, version: 1.13.0b1
+[0m01:48:08.908308 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m01:48:08.908982 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '2fb5b55e-1540-4db1-b9d5-cf522e54b63a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000258CC53D350>]}
+[0m01:48:10.616580 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '2fb5b55e-1540-4db1-b9d5-cf522e54b63a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000258B93F8410>]}
+[0m01:48:10.627405 [info ] [MainThread]: Performance info: D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\perf_info.json
+[0m01:48:10.834769 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m01:48:10.841698 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m01:48:10.940337 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m01:48:10.943186 [debug] [MainThread]: Command `dbt parse` succeeded at 01:48:10.942841 after 6.05 seconds
+[0m01:48:10.944131 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000258BAC7FE70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000258CC7BD8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000258CC980EF0>]}
+[0m01:48:10.945070 [debug] [MainThread]: Flushing usage events
+[0m01:48:13.450077 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:48:25.301023 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA10B02E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA133EFED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA133EFC50>]}
+
+
+============================== 01:48:25.314646 | 148d23b0-68c7-4102-ba41-6e56c6eb25ec ==============================
+[0m01:48:25.314646 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m01:48:25.316342 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt build', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m01:48:25.317339 [debug] [MainThread]: Tracking: tracking
+[0m01:48:29.158420 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '148d23b0-68c7-4102-ba41-6e56c6eb25ec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA11252B10>]}
+[0m01:48:29.272262 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '148d23b0-68c7-4102-ba41-6e56c6eb25ec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA0F35F570>]}
+[0m01:48:29.273213 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m01:48:30.090567 [debug] [MainThread]: checksum: 88f1311236cf084cc998144e0fed4f78b9f08d88e369fec3630e2f2ccb4646d2, vars: {}, profile: aov_profile, target: dev, version: 1.13.0b1
+[0m01:48:30.241185 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m01:48:30.241630 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m01:48:30.241941 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m01:48:30.246881 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '148d23b0-68c7-4102-ba41-6e56c6eb25ec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA24F7F350>]}
+[0m01:48:30.322624 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m01:48:30.326210 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m01:48:30.468539 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m01:48:30.637127 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '148d23b0-68c7-4102-ba41-6e56c6eb25ec', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA2622C140>]}
+[0m01:48:30.638514 [info ] [MainThread]: Found 562 macros
+[0m01:48:30.651348 [warn ] [MainThread]: [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m01:48:30.664412 [debug] [MainThread]: Command end result
+[0m01:48:30.809788 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m01:48:30.813236 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m01:48:30.817119 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m01:48:30.823682 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\run_results.json
+[0m01:48:30.825821 [debug] [MainThread]: Command `dbt build` succeeded at 01:48:30.825631 after 5.87 seconds
+[0m01:48:30.826346 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA1324FE70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA24D6EEB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CA2606D300>]}
+[0m01:48:30.826833 [debug] [MainThread]: Flushing usage events
+[0m01:48:32.688613 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:49:45.473799 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA2F232E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA31AD3ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA31AD39D0>]}
+
+
+============================== 01:49:45.483275 | a6f166b6-8793-4d9c-9395-e0531ef73af3 ==============================
+[0m01:49:45.483275 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m01:49:45.484951 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt parse', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m01:49:45.485857 [debug] [MainThread]: Tracking: tracking
+[0m01:49:49.806797 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a6f166b6-8793-4d9c-9395-e0531ef73af3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA2F982B10>]}
+[0m01:49:49.964056 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a6f166b6-8793-4d9c-9395-e0531ef73af3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA433906B0>]}
+[0m01:49:49.965555 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m01:49:51.869478 [debug] [MainThread]: checksum: 88f1311236cf084cc998144e0fed4f78b9f08d88e369fec3630e2f2ccb4646d2, vars: {}, profile: aov_profile, target: dev, version: 1.13.0b1
+[0m01:49:52.062350 [info ] [MainThread]: Unable to do partial parsing because a project config has changed
+[0m01:49:52.063431 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'a6f166b6-8793-4d9c-9395-e0531ef73af3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA44911050>]}
+[0m01:49:58.580530 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'a6f166b6-8793-4d9c-9395-e0531ef73af3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA44967F20>]}
+[0m01:49:58.607288 [info ] [MainThread]: Performance info: D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\perf_info.json
+[0m01:49:59.129401 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m01:49:59.147561 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m01:49:59.297070 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m01:49:59.300070 [debug] [MainThread]: Command `dbt parse` succeeded at 01:49:59.299743 after 14.64 seconds
+[0m01:49:59.301026 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA3197FE70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA44CE9EF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA44EB1090>]}
+[0m01:49:59.302005 [debug] [MainThread]: Flushing usage events
+[0m01:50:01.755156 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:50:38.466534 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180D2992E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180D526FED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180D526FC50>]}
+
+
+============================== 01:50:38.491696 | aafdf87f-47b6-4f2b-a530-2894052e7986 ==============================
+[0m01:50:38.491696 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m01:50:38.495639 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt build', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m01:50:38.498478 [debug] [MainThread]: Tracking: tracking
+[0m01:50:42.394426 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'aafdf87f-47b6-4f2b-a530-2894052e7986', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180D30D2B10>]}
+[0m01:50:42.513354 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'aafdf87f-47b6-4f2b-a530-2894052e7986', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180D11EF570>]}
+[0m01:50:42.516163 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m01:50:43.174723 [debug] [MainThread]: checksum: 88f1311236cf084cc998144e0fed4f78b9f08d88e369fec3630e2f2ccb4646d2, vars: {}, profile: aov_profile, target: dev, version: 1.13.0b1
+[0m01:50:43.458655 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m01:50:43.459132 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m01:50:43.459480 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m01:50:43.471303 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'aafdf87f-47b6-4f2b-a530-2894052e7986', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180E6DE7850>]}
+[0m01:50:43.651300 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m01:50:43.654529 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m01:50:43.742729 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m01:50:44.110587 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'aafdf87f-47b6-4f2b-a530-2894052e7986', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180E81386E0>]}
+[0m01:50:44.112610 [info ] [MainThread]: Found 2 models, 3 data tests, 2 sources, 562 macros
+[0m01:50:44.125985 [info ] [MainThread]: 
+[0m01:50:44.129246 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m01:50:44.133025 [info ] [MainThread]: 
+[0m01:50:44.136485 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m01:50:44.154370 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026'
+[0m01:50:44.155595 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:50:49.863410 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026_cymbal_pets'
+[0m01:50:49.865012 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:50:51.090762 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'aafdf87f-47b6-4f2b-a530-2894052e7986', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180E816FAF0>]}
+[0m01:50:51.092998 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:50:51.128690 [debug] [Thread-2 (]: Began running node model.aov_analysis.stg_orders
+[0m01:50:51.130960 [debug] [Thread-1 (]: Began running node model.aov_analysis.stg_order_items
+[0m01:50:51.134446 [info ] [Thread-2 (]: 2 of 5 START sql view model cymbal_pets.stg_orders ............................. [RUN]
+[0m01:50:51.142022 [debug] [Thread-2 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_orders'
+[0m01:50:51.139433 [info ] [Thread-1 (]: 1 of 5 START sql view model cymbal_pets.stg_order_items ........................ [RUN]
+[0m01:50:51.144640 [debug] [Thread-2 (]: Began compiling node model.aov_analysis.stg_orders
+[0m01:50:51.147583 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_order_items'
+[0m01:50:51.197426 [debug] [Thread-1 (]: Began compiling node model.aov_analysis.stg_order_items
+[0m01:50:51.199637 [debug] [Thread-2 (]: Writing injected SQL for node "model.aov_analysis.stg_orders"
+[0m01:50:51.206005 [debug] [Thread-1 (]: Writing injected SQL for node "model.aov_analysis.stg_order_items"
+[0m01:50:51.211400 [debug] [Thread-1 (]: Began executing node model.aov_analysis.stg_order_items
+[0m01:50:51.228229 [debug] [Thread-2 (]: Began executing node model.aov_analysis.stg_orders
+[0m01:50:51.377504 [debug] [Thread-2 (]: Writing runtime sql for node "model.aov_analysis.stg_orders"
+[0m01:50:51.382300 [debug] [Thread-1 (]: Writing runtime sql for node "model.aov_analysis.stg_order_items"
+[0m01:50:51.388340 [debug] [Thread-2 (]: On model.aov_analysis.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_orders"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  OPTIONS()
+  as -- models/staging/stg_orders.sql
+SELECT
+  order_id,
+  order_date,
+  channel,
+  COALESCE(customer_type, 'Guest') AS customer_type
+FROM `YOUR_GCP_PROJECT_ID`.`YOUR_DATASET`.`orders`;
+
+
+[0m01:50:51.390098 [debug] [Thread-1 (]: On model.aov_analysis.stg_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_order_items"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+  OPTIONS()
+  as -- models/staging/stg_order_items.sql
+SELECT
+  order_id,
+  product_id,
+  quantity,
+  price
+FROM `YOUR_GCP_PROJECT_ID`.`YOUR_DATASET`.`order_items`;
+
+
+[0m01:50:51.391381 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m01:50:51.392624 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m01:50:52.581793 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:9b8873ca-5820-43aa-8680-9d5da00e109c&page=queryresults
+[0m01:50:52.586375 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:9b8873ca-5820-43aa-8680-9d5da00e109c&page=queryresults
+[0m01:50:52.600225 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:bf542575-004d-499f-b013-e94d8046d3c6&page=queryresults
+[0m01:50:52.605180 [error] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:bf542575-004d-499f-b013-e94d8046d3c6&page=queryresults
+[0m01:50:52.961119 [debug] [Thread-2 (]: Database Error in model stg_orders (models\staging\stg_orders.sql)
+  Invalid project ID 'YOUR_GCP_PROJECT_ID'. Project IDs must contain 6-63 lowercase letters, digits, or dashes. Some project IDs also include domain name separated by a colon. IDs must start with a letter and may not end with a dash.
+  compiled code at target\run\aov_analysis\models\staging\stg_orders.sql
+[0m01:50:52.975707 [debug] [Thread-1 (]: Database Error in model stg_order_items (models\staging\stg_order_items.sql)
+  Invalid project ID 'YOUR_GCP_PROJECT_ID'. Project IDs must contain 6-63 lowercase letters, digits, or dashes. Some project IDs also include domain name separated by a colon. IDs must start with a letter and may not end with a dash.
+  compiled code at target\run\aov_analysis\models\staging\stg_order_items.sql
+[0m01:50:52.984917 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'aafdf87f-47b6-4f2b-a530-2894052e7986', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180E8241640>]}
+[0m01:50:52.987085 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'aafdf87f-47b6-4f2b-a530-2894052e7986', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180E817A810>]}
+[0m01:50:52.990473 [error] [Thread-2 (]: 2 of 5 ERROR creating sql view model cymbal_pets.stg_orders .................... [[31mERROR[0m in 1.82s]
+[0m01:50:52.996963 [debug] [Thread-2 (]: Finished running node model.aov_analysis.stg_orders
+[0m01:50:52.994019 [error] [Thread-1 (]: 1 of 5 ERROR creating sql view model cymbal_pets.stg_order_items ............... [[31mERROR[0m in 1.83s]
+[0m01:50:53.001323 [debug] [Thread-7 (]: Marking all children of 'model.aov_analysis.stg_orders' to be skipped because of status 'error'.  Reason: Database Error in model stg_orders (models\staging\stg_orders.sql)
+  Invalid project ID 'YOUR_GCP_PROJECT_ID'. Project IDs must contain 6-63 lowercase letters, digits, or dashes. Some project IDs also include domain name separated by a colon. IDs must start with a letter and may not end with a dash.
+  compiled code at target\run\aov_analysis\models\staging\stg_orders.sql.
+[0m01:50:53.006429 [debug] [Thread-1 (]: Finished running node model.aov_analysis.stg_order_items
+[0m01:50:53.015345 [debug] [Thread-3 (]: Began running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m01:50:53.019813 [debug] [Thread-4 (]: Began running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m01:50:53.024826 [debug] [Thread-7 (]: Marking all children of 'model.aov_analysis.stg_order_items' to be skipped because of status 'error'.  Reason: Database Error in model stg_order_items (models\staging\stg_order_items.sql)
+  Invalid project ID 'YOUR_GCP_PROJECT_ID'. Project IDs must contain 6-63 lowercase letters, digits, or dashes. Some project IDs also include domain name separated by a colon. IDs must start with a letter and may not end with a dash.
+  compiled code at target\run\aov_analysis\models\staging\stg_order_items.sql.
+[0m01:50:53.029885 [info ] [Thread-3 (]: 3 of 5 SKIP test not_null_stg_orders_order_id .................................. [[33mSKIP[0m]
+[0m01:50:53.036126 [info ] [Thread-4 (]: 4 of 5 SKIP test unique_stg_orders_order_id .................................... [[33mSKIP[0m]
+[0m01:50:53.044574 [debug] [Thread-3 (]: Finished running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m01:50:53.046893 [debug] [Thread-2 (]: Began running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m01:50:53.049010 [debug] [Thread-4 (]: Finished running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m01:50:53.052680 [debug] [Thread-7 (]: Marking all children of 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64' to be skipped because of status 'skipped'. 
+[0m01:50:53.055487 [info ] [Thread-2 (]: 5 of 5 SKIP test not_null_stg_order_items_order_id ............................. [[33mSKIP[0m]
+[0m01:50:53.057670 [debug] [Thread-7 (]: Marking all children of 'test.aov_analysis.unique_stg_orders_order_id.e3b841c71a' to be skipped because of status 'skipped'. 
+[0m01:50:53.058965 [debug] [Thread-2 (]: Finished running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m01:50:53.060354 [debug] [Thread-7 (]: Marking all children of 'test.aov_analysis.not_null_stg_order_items_order_id.2063801f96' to be skipped because of status 'skipped'. 
+[0m01:50:53.064479 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m01:50:53.067110 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m01:50:53.070398 [debug] [MainThread]: Connection 'list_gdgmedan2026' was properly closed.
+[0m01:50:53.072426 [debug] [MainThread]: Connection 'list_gdgmedan2026_cymbal_pets' was properly closed.
+[0m01:50:53.074356 [debug] [MainThread]: Connection 'model.aov_analysis.stg_orders' was properly closed.
+[0m01:50:53.076098 [debug] [MainThread]: Connection 'model.aov_analysis.stg_order_items' was properly closed.
+[0m01:50:53.078335 [info ] [MainThread]: 
+[0m01:50:53.080981 [info ] [MainThread]: Finished running 3 data tests, 2 view models in 0 hours 0 minutes and 8.94 seconds (8.94s).
+[0m01:50:53.090183 [debug] [MainThread]: Command end result
+[0m01:50:53.175940 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m01:50:53.180822 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m01:50:53.186537 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m01:50:53.200490 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\run_results.json
+[0m01:50:53.201326 [info ] [MainThread]: 
+[0m01:50:53.202456 [info ] [MainThread]: [31mCompleted with 2 errors, 0 partial successes, and 0 warnings:[0m
+[0m01:50:53.203261 [info ] [MainThread]: 
+[0m01:50:53.204158 [error] [MainThread]: [[31mERROR[0m]: in model stg_orders (models\staging\stg_orders.sql)
+[0m01:50:53.205076 [error] [MainThread]:   Database Error in model stg_orders (models\staging\stg_orders.sql)
+  Invalid project ID 'YOUR_GCP_PROJECT_ID'. Project IDs must contain 6-63 lowercase letters, digits, or dashes. Some project IDs also include domain name separated by a colon. IDs must start with a letter and may not end with a dash.
+  compiled code at target\run\aov_analysis\models\staging\stg_orders.sql
+[0m01:50:53.205867 [info ] [MainThread]: 
+[0m01:50:53.206741 [info ] [MainThread]:   compiled code at target\compiled\aov_analysis\models\staging\stg_orders.sql
+[0m01:50:53.208178 [info ] [MainThread]: 
+[0m01:50:53.209665 [error] [MainThread]: [[31mERROR[0m]: in model stg_order_items (models\staging\stg_order_items.sql)
+[0m01:50:53.210897 [error] [MainThread]:   Database Error in model stg_order_items (models\staging\stg_order_items.sql)
+  Invalid project ID 'YOUR_GCP_PROJECT_ID'. Project IDs must contain 6-63 lowercase letters, digits, or dashes. Some project IDs also include domain name separated by a colon. IDs must start with a letter and may not end with a dash.
+  compiled code at target\run\aov_analysis\models\staging\stg_order_items.sql
+[0m01:50:53.211624 [info ] [MainThread]: 
+[0m01:50:53.212367 [info ] [MainThread]:   compiled code at target\compiled\aov_analysis\models\staging\stg_order_items.sql
+[0m01:50:53.213156 [info ] [MainThread]: 
+[0m01:50:53.214379 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=2 SKIP=3 NO-OP=0 REUSED=0 TOTAL=5
+[0m01:50:53.217412 [debug] [MainThread]: Command `dbt build` failed at 01:50:53.217087 after 15.35 seconds
+[0m01:50:53.218194 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180E80FF8B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180E81D7570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000180E81D76B0>]}
+[0m01:50:53.218758 [debug] [MainThread]: Flushing usage events
+[0m01:50:55.101590 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:52:47.464414 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F475972E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F478203ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F4782039D0>]}
+
+
+============================== 01:52:47.474049 | 29cc73fd-d466-4a22-b7fd-4f301573977d ==============================
+[0m01:52:47.474049 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m01:52:47.474997 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m01:52:47.475696 [debug] [MainThread]: Tracking: tracking
+[0m01:52:49.235382 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m01:52:49.236768 [info ] [MainThread]: python version: 3.13.1
+[0m01:52:49.238502 [info ] [MainThread]: python path: D:\Gilang\kelas\Google\GDG2026\.venv\Scripts\python.exe
+[0m01:52:49.240397 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m01:52:52.295504 [info ] [MainThread]: Using profiles dir at D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt
+[0m01:52:52.296417 [info ] [MainThread]: Using profiles.yml file at D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\profiles.yml
+[0m01:52:52.296953 [info ] [MainThread]: Using dbt_project.yml file at D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\dbt_project.yml
+[0m01:52:52.297468 [info ] [MainThread]: adapter type: bigquery
+[0m01:52:52.297991 [info ] [MainThread]: adapter version: 1.12.4
+[0m01:52:52.492045 [info ] [MainThread]: Configuration:
+[0m01:52:52.492999 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m01:52:52.493598 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m01:52:52.494175 [info ] [MainThread]: Required dependencies:
+[0m01:52:52.494770 [debug] [MainThread]: Executing "git --help"
+[0m01:52:52.568583 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m01:52:52.569270 [debug] [MainThread]: STDERR: "b''"
+[0m01:52:52.569841 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m01:52:52.570368 [info ] [MainThread]: Connection:
+[0m01:52:52.570867 [info ] [MainThread]:   method: oauth
+[0m01:52:52.571316 [info ] [MainThread]:   database: gdgmedan2026
+[0m01:52:52.571766 [info ] [MainThread]:   execution_project: gdgmedan2026
+[0m01:52:52.572227 [info ] [MainThread]:   schema: cymbal_pets
+[0m01:52:52.572648 [info ] [MainThread]:   location: US
+[0m01:52:52.573071 [info ] [MainThread]:   priority: None
+[0m01:52:52.573674 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m01:52:52.574310 [info ] [MainThread]:   reservation: None
+[0m01:52:52.574859 [info ] [MainThread]:   impersonate_service_account: None
+[0m01:52:52.575600 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m01:52:52.576262 [info ] [MainThread]:   job_retries: 1
+[0m01:52:52.577120 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m01:52:52.577985 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m01:52:52.578561 [info ] [MainThread]:   job_link_info_level_log: False
+[0m01:52:52.579129 [info ] [MainThread]:   timeout_seconds: 300
+[0m01:52:52.579836 [info ] [MainThread]:   client_id: None
+[0m01:52:52.580788 [info ] [MainThread]:   token_uri: None
+[0m01:52:52.581560 [info ] [MainThread]:   compute_region: None
+[0m01:52:52.582186 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m01:52:52.582746 [info ] [MainThread]:   gcs_bucket: None
+[0m01:52:52.583298 [info ] [MainThread]:   dataproc_batch: None
+[0m01:52:52.584026 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m01:52:53.505603 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m01:52:53.506471 [debug] [MainThread]: On debug: select 1 as id
+[0m01:52:53.507327 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:53:00.786161 [debug] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:2964d41f-c015-4a51-a198-c20825a91389&page=queryresults
+[0m01:53:01.399452 [debug] [MainThread]: SQL status: OK in 0.611 seconds
+[0m01:53:02.296287 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m01:53:02.300173 [info ] [MainThread]: [32mAll checks passed![0m
+[0m01:53:02.310566 [debug] [MainThread]: Command `dbt debug` succeeded at 01:53:02.308773 after 15.39 seconds
+[0m01:53:02.314525 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m01:53:02.318082 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F409AA0180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F409BCCCB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F409A4BDF0>]}
+[0m01:53:02.321474 [debug] [MainThread]: Flushing usage events
+[0m01:53:03.948680 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:53:39.197016 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002051B4D2E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002051DDBFED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002051DDBFC50>]}
+
+
+============================== 01:53:39.210593 | 09cc5212-a9bf-4887-a5e1-b69c0e8a8286 ==============================
+[0m01:53:39.210593 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m01:53:39.212397 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt build', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m01:53:39.213853 [debug] [MainThread]: Tracking: tracking
+[0m01:53:44.784016 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '09cc5212-a9bf-4887-a5e1-b69c0e8a8286', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002051BC22B10>]}
+[0m01:53:45.014077 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '09cc5212-a9bf-4887-a5e1-b69c0e8a8286', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020519D2F570>]}
+[0m01:53:45.015776 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m01:53:46.505456 [debug] [MainThread]: checksum: 88f1311236cf084cc998144e0fed4f78b9f08d88e369fec3630e2f2ccb4646d2, vars: {}, profile: aov_profile, target: dev, version: 1.13.0b1
+[0m01:53:46.972636 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m01:53:46.976586 [debug] [MainThread]: Partial parsing: updated file: aov_analysis://models\staging\sources.yml
+[0m01:53:49.286110 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '09cc5212-a9bf-4887-a5e1-b69c0e8a8286', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020530F89050>]}
+[0m01:53:49.634025 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m01:53:49.639437 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m01:53:49.716116 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m01:53:49.797977 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '09cc5212-a9bf-4887-a5e1-b69c0e8a8286', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205310D3A70>]}
+[0m01:53:49.798925 [info ] [MainThread]: Found 2 models, 3 data tests, 2 sources, 562 macros
+[0m01:53:49.802915 [info ] [MainThread]: 
+[0m01:53:49.803832 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m01:53:49.806358 [info ] [MainThread]: 
+[0m01:53:49.809734 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m01:53:49.820119 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026'
+[0m01:53:49.821959 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:53:56.638204 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026_cymbal_pets'
+[0m01:53:56.640557 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:53:58.691729 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '09cc5212-a9bf-4887-a5e1-b69c0e8a8286', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002053111B770>]}
+[0m01:53:58.694034 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:53:58.731312 [debug] [Thread-1 (]: Began running node model.aov_analysis.stg_order_items
+[0m01:53:58.737553 [debug] [Thread-2 (]: Began running node model.aov_analysis.stg_orders
+[0m01:53:58.740660 [info ] [Thread-1 (]: 1 of 5 START sql view model cymbal_pets.stg_order_items ........................ [RUN]
+[0m01:53:58.755966 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_order_items'
+[0m01:53:58.743811 [info ] [Thread-2 (]: 2 of 5 START sql view model cymbal_pets.stg_orders ............................. [RUN]
+[0m01:53:58.760933 [debug] [Thread-1 (]: Began compiling node model.aov_analysis.stg_order_items
+[0m01:53:58.771718 [debug] [Thread-2 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_orders'
+[0m01:53:58.795989 [debug] [Thread-2 (]: Began compiling node model.aov_analysis.stg_orders
+[0m01:53:58.844941 [debug] [Thread-2 (]: Writing injected SQL for node "model.aov_analysis.stg_orders"
+[0m01:53:58.849230 [debug] [Thread-1 (]: Writing injected SQL for node "model.aov_analysis.stg_order_items"
+[0m01:53:58.853775 [debug] [Thread-1 (]: Began executing node model.aov_analysis.stg_order_items
+[0m01:53:58.871515 [debug] [Thread-2 (]: Began executing node model.aov_analysis.stg_orders
+[0m01:53:59.082102 [debug] [Thread-2 (]: Writing runtime sql for node "model.aov_analysis.stg_orders"
+[0m01:53:59.085881 [debug] [Thread-1 (]: Writing runtime sql for node "model.aov_analysis.stg_order_items"
+[0m01:53:59.088466 [debug] [Thread-2 (]: On model.aov_analysis.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_orders"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  OPTIONS()
+  as -- models/staging/stg_orders.sql
+SELECT
+  order_id,
+  order_date,
+  channel,
+  COALESCE(customer_type, 'Guest') AS customer_type
+FROM `gdgmedan2026`.`cymbal_pets`.`orders`;
+
+
+[0m01:53:59.090470 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m01:53:59.092251 [debug] [Thread-1 (]: On model.aov_analysis.stg_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_order_items"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+  OPTIONS()
+  as -- models/staging/stg_order_items.sql
+SELECT
+  order_id,
+  product_id,
+  quantity,
+  price
+FROM `gdgmedan2026`.`cymbal_pets`.`order_items`;
+
+
+[0m01:53:59.095053 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m01:54:01.160855 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:f66d373c-8ee6-41cd-9a9f-5048d57c74ae&page=queryresults
+[0m01:54:01.180772 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:9cdddaa8-dbe6-4a96-bc11-adb221779763&page=queryresults
+[0m01:54:01.549666 [error] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:f66d373c-8ee6-41cd-9a9f-5048d57c74ae&page=queryresults
+[0m01:54:01.646361 [debug] [Thread-2 (]: Database Error in model stg_orders (models\staging\stg_orders.sql)
+  Unrecognized name: channel at [10:3]
+  compiled code at target\run\aov_analysis\models\staging\stg_orders.sql
+[0m01:54:01.655951 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '09cc5212-a9bf-4887-a5e1-b69c0e8a8286', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002053121FBA0>]}
+[0m01:54:01.657875 [error] [Thread-2 (]: 2 of 5 ERROR creating sql view model cymbal_pets.stg_orders .................... [[31mERROR[0m in 2.89s]
+[0m01:54:01.660353 [debug] [Thread-2 (]: Finished running node model.aov_analysis.stg_orders
+[0m01:54:01.664533 [debug] [Thread-7 (]: Marking all children of 'model.aov_analysis.stg_orders' to be skipped because of status 'error'.  Reason: Database Error in model stg_orders (models\staging\stg_orders.sql)
+  Unrecognized name: channel at [10:3]
+  compiled code at target\run\aov_analysis\models\staging\stg_orders.sql.
+[0m01:54:01.668518 [debug] [Thread-3 (]: Began running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m01:54:01.670142 [debug] [Thread-4 (]: Began running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m01:54:01.671375 [info ] [Thread-3 (]: 3 of 5 SKIP test not_null_stg_orders_order_id .................................. [[33mSKIP[0m]
+[0m01:54:01.675454 [debug] [Thread-3 (]: Finished running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m01:54:01.677771 [debug] [Thread-7 (]: Marking all children of 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64' to be skipped because of status 'skipped'. 
+[0m01:54:01.672849 [info ] [Thread-4 (]: 4 of 5 SKIP test unique_stg_orders_order_id .................................... [[33mSKIP[0m]
+[0m01:54:01.685368 [debug] [Thread-4 (]: Finished running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m01:54:01.686709 [debug] [Thread-7 (]: Marking all children of 'test.aov_analysis.unique_stg_orders_order_id.e3b841c71a' to be skipped because of status 'skipped'. 
+[0m01:54:01.979529 [debug] [Thread-1 (]: SQL status: OK in 0.794 seconds
+[0m01:54:02.323766 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '09cc5212-a9bf-4887-a5e1-b69c0e8a8286', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020531096B10>]}
+[0m01:54:02.325393 [info ] [Thread-1 (]: 1 of 5 OK created sql view model cymbal_pets.stg_order_items ................... [[32mCREATE VIEW (0 processed)[0m in 3.58s]
+[0m01:54:02.328184 [debug] [Thread-1 (]: Finished running node model.aov_analysis.stg_order_items
+[0m01:54:02.330695 [debug] [Thread-2 (]: Began running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m01:54:02.332586 [info ] [Thread-2 (]: 5 of 5 START test not_null_stg_order_items_order_id ............................ [RUN]
+[0m01:54:02.334713 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.aov_analysis.stg_orders, now test.aov_analysis.not_null_stg_order_items_order_id.2063801f96)
+[0m01:54:02.336471 [debug] [Thread-2 (]: Began compiling node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m01:54:02.401724 [debug] [Thread-2 (]: Writing injected SQL for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m01:54:02.404666 [debug] [Thread-2 (]: Began executing node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m01:54:02.458021 [debug] [Thread-2 (]: Writing runtime sql for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m01:54:02.461470 [debug] [Thread-2 (]: On test.aov_analysis.not_null_stg_order_items_order_id.2063801f96: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m01:54:02.463601 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m01:54:04.461976 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:2b85f0e0-95c8-4e7b-a00b-e95ff372295a&page=queryresults
+[0m01:54:04.872337 [debug] [Thread-2 (]: SQL status: OK in 0.407 seconds
+[0m01:54:05.872294 [info ] [Thread-2 (]: 5 of 5 PASS not_null_stg_order_items_order_id .................................. [[32mPASS[0m in 3.54s]
+[0m01:54:05.876420 [debug] [Thread-2 (]: Finished running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m01:54:05.881780 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m01:54:05.884789 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m01:54:05.886385 [debug] [MainThread]: Connection 'list_gdgmedan2026' was properly closed.
+[0m01:54:05.887970 [debug] [MainThread]: Connection 'list_gdgmedan2026_cymbal_pets' was properly closed.
+[0m01:54:05.889337 [debug] [MainThread]: Connection 'model.aov_analysis.stg_order_items' was properly closed.
+[0m01:54:05.890676 [debug] [MainThread]: Connection 'test.aov_analysis.not_null_stg_order_items_order_id.2063801f96' was properly closed.
+[0m01:54:05.896186 [info ] [MainThread]: 
+[0m01:54:05.899985 [info ] [MainThread]: Finished running 3 data tests, 2 view models in 0 hours 0 minutes and 16.09 seconds (16.09s).
+[0m01:54:05.905490 [debug] [MainThread]: Command end result
+[0m01:54:06.077621 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m01:54:06.086251 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m01:54:06.099249 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m01:54:06.124114 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\run_results.json
+[0m01:54:06.127770 [info ] [MainThread]: 
+[0m01:54:06.129641 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m01:54:06.131145 [info ] [MainThread]: 
+[0m01:54:06.132746 [error] [MainThread]: [[31mERROR[0m]: in model stg_orders (models\staging\stg_orders.sql)
+[0m01:54:06.134297 [error] [MainThread]:   Database Error in model stg_orders (models\staging\stg_orders.sql)
+  Unrecognized name: channel at [10:3]
+  compiled code at target\run\aov_analysis\models\staging\stg_orders.sql
+[0m01:54:06.136141 [info ] [MainThread]: 
+[0m01:54:06.138141 [info ] [MainThread]:   compiled code at target\compiled\aov_analysis\models\staging\stg_orders.sql
+[0m01:54:06.139486 [info ] [MainThread]: 
+[0m01:54:06.140758 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=1 SKIP=2 NO-OP=0 REUSED=0 TOTAL=5
+[0m01:54:06.149367 [debug] [MainThread]: Command `dbt build` failed at 01:54:06.148943 after 27.48 seconds
+[0m01:54:06.150766 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020531191700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020531999D10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002053199BF70>]}
+[0m01:54:06.152842 [debug] [MainThread]: Flushing usage events
+[0m01:54:08.776622 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:59:10.913872 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A09EFC2E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0A188FED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0A188FC50>]}
+
+
+============================== 01:59:10.926919 | a77636f8-fba7-4f6a-bee0-df517db37a12 ==============================
+[0m01:59:10.926919 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m01:59:10.928650 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt build', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m01:59:10.929761 [debug] [MainThread]: Tracking: tracking
+[0m01:59:15.727593 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a77636f8-fba7-4f6a-bee0-df517db37a12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A09F702B10>]}
+[0m01:59:15.944985 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a77636f8-fba7-4f6a-bee0-df517db37a12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A09D83F570>]}
+[0m01:59:15.946986 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m01:59:17.454952 [debug] [MainThread]: checksum: 88f1311236cf084cc998144e0fed4f78b9f08d88e369fec3630e2f2ccb4646d2, vars: {}, profile: aov_profile, target: dev, version: 1.13.0b1
+[0m01:59:18.027371 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m01:59:18.028892 [debug] [MainThread]: Partial parsing: updated file: aov_analysis://models\staging\stg_orders.sql
+[0m01:59:19.840986 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'a77636f8-fba7-4f6a-bee0-df517db37a12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0B3437E50>]}
+[0m01:59:20.157952 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m01:59:20.165135 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m01:59:20.321628 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m01:59:20.443428 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'a77636f8-fba7-4f6a-bee0-df517db37a12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0B4AD6B70>]}
+[0m01:59:20.444744 [info ] [MainThread]: Found 2 models, 3 data tests, 2 sources, 562 macros
+[0m01:59:20.451860 [info ] [MainThread]: 
+[0m01:59:20.453155 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m01:59:20.454275 [info ] [MainThread]: 
+[0m01:59:20.457197 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m01:59:20.473189 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026'
+[0m01:59:20.475204 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:59:27.872710 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026_cymbal_pets'
+[0m01:59:27.873833 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:59:29.741545 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a77636f8-fba7-4f6a-bee0-df517db37a12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0B480FE70>]}
+[0m01:59:29.743785 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:59:29.761927 [debug] [Thread-2 (]: Began running node model.aov_analysis.stg_orders
+[0m01:59:29.763090 [debug] [Thread-1 (]: Began running node model.aov_analysis.stg_order_items
+[0m01:59:29.764532 [info ] [Thread-2 (]: 2 of 5 START sql view model cymbal_pets.stg_orders ............................. [RUN]
+[0m01:59:29.766296 [info ] [Thread-1 (]: 1 of 5 START sql view model cymbal_pets.stg_order_items ........................ [RUN]
+[0m01:59:29.768924 [debug] [Thread-2 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_orders'
+[0m01:59:29.770740 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_order_items'
+[0m01:59:29.772257 [debug] [Thread-2 (]: Began compiling node model.aov_analysis.stg_orders
+[0m01:59:29.773474 [debug] [Thread-1 (]: Began compiling node model.aov_analysis.stg_order_items
+[0m01:59:29.796478 [debug] [Thread-2 (]: Writing injected SQL for node "model.aov_analysis.stg_orders"
+[0m01:59:29.806273 [debug] [Thread-1 (]: Writing injected SQL for node "model.aov_analysis.stg_order_items"
+[0m01:59:29.809653 [debug] [Thread-2 (]: Began executing node model.aov_analysis.stg_orders
+[0m01:59:29.817562 [debug] [Thread-1 (]: Began executing node model.aov_analysis.stg_order_items
+[0m01:59:29.936660 [debug] [Thread-1 (]: Writing runtime sql for node "model.aov_analysis.stg_order_items"
+[0m01:59:29.941500 [debug] [Thread-2 (]: Writing runtime sql for node "model.aov_analysis.stg_orders"
+[0m01:59:29.944333 [debug] [Thread-1 (]: On model.aov_analysis.stg_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_order_items"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+  OPTIONS()
+  as -- models/staging/stg_order_items.sql
+SELECT
+  order_id,
+  product_id,
+  quantity,
+  price
+FROM `gdgmedan2026`.`cymbal_pets`.`order_items`;
+
+
+[0m01:59:29.947131 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m01:59:29.951384 [debug] [Thread-2 (]: On model.aov_analysis.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_orders"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  OPTIONS()
+  as -- models/staging/stg_orders.sql
+SELECT
+  order_id,
+  order_date,
+  order_type AS channel,
+  'Guest' AS customer_type
+FROM `gdgmedan2026`.`cymbal_pets`.`orders`;
+
+
+[0m01:59:29.953758 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m01:59:31.953179 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:dccd30df-313b-43b3-8d49-6e473efe750b&page=queryresults
+[0m01:59:31.956514 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:85675f25-fb58-4200-b398-62c38d8995d3&page=queryresults
+[0m01:59:32.680935 [debug] [Thread-1 (]: SQL status: OK in 0.725 seconds
+[0m01:59:32.720832 [debug] [Thread-2 (]: SQL status: OK in 0.762 seconds
+[0m01:59:33.060751 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a77636f8-fba7-4f6a-bee0-df517db37a12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0B52A1CC0>]}
+[0m01:59:33.062830 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a77636f8-fba7-4f6a-bee0-df517db37a12', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0B4ADE150>]}
+[0m01:59:33.066125 [info ] [Thread-1 (]: 1 of 5 OK created sql view model cymbal_pets.stg_order_items ................... [[32mCREATE VIEW (0 processed)[0m in 3.27s]
+[0m01:59:33.069695 [info ] [Thread-2 (]: 2 of 5 OK created sql view model cymbal_pets.stg_orders ........................ [[32mCREATE VIEW (0 processed)[0m in 3.29s]
+[0m01:59:33.074364 [debug] [Thread-1 (]: Finished running node model.aov_analysis.stg_order_items
+[0m01:59:33.079452 [debug] [Thread-2 (]: Finished running node model.aov_analysis.stg_orders
+[0m01:59:33.083977 [debug] [Thread-3 (]: Began running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m01:59:33.089361 [debug] [Thread-4 (]: Began running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m01:59:33.095207 [debug] [Thread-1 (]: Began running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m01:59:33.086699 [info ] [Thread-3 (]: 3 of 5 START test not_null_stg_order_items_order_id ............................ [RUN]
+[0m01:59:33.098018 [info ] [Thread-4 (]: 4 of 5 START test not_null_stg_orders_order_id ................................. [RUN]
+[0m01:59:33.101218 [debug] [Thread-3 (]: Acquiring new bigquery connection 'test.aov_analysis.not_null_stg_order_items_order_id.2063801f96'
+[0m01:59:33.099345 [info ] [Thread-1 (]: 5 of 5 START test unique_stg_orders_order_id ................................... [RUN]
+[0m01:59:33.103253 [debug] [Thread-4 (]: Acquiring new bigquery connection 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64'
+[0m01:59:33.104553 [debug] [Thread-3 (]: Began compiling node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m01:59:33.106644 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.aov_analysis.stg_order_items, now test.aov_analysis.unique_stg_orders_order_id.e3b841c71a)
+[0m01:59:33.109111 [debug] [Thread-4 (]: Began compiling node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m01:59:33.155754 [debug] [Thread-1 (]: Began compiling node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m01:59:33.160948 [debug] [Thread-3 (]: Writing injected SQL for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m01:59:33.178276 [debug] [Thread-4 (]: Writing injected SQL for node "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"
+[0m01:59:33.200492 [debug] [Thread-1 (]: Writing injected SQL for node "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"
+[0m01:59:33.203456 [debug] [Thread-3 (]: Began executing node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m01:59:33.217490 [debug] [Thread-4 (]: Began executing node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m01:59:33.285174 [debug] [Thread-4 (]: Writing runtime sql for node "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"
+[0m01:59:33.286721 [debug] [Thread-3 (]: Writing runtime sql for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m01:59:33.288485 [debug] [Thread-1 (]: Began executing node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m01:59:33.294280 [debug] [Thread-1 (]: Writing runtime sql for node "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"
+[0m01:59:33.296946 [debug] [Thread-3 (]: On test.aov_analysis.not_null_stg_order_items_order_id.2063801f96: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m01:59:33.298584 [debug] [Thread-4 (]: On test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m01:59:33.300287 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m01:59:33.301956 [debug] [Thread-1 (]: On test.aov_analysis.unique_stg_orders_order_id.e3b841c71a: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with dbt_test__target as (
+
+  select order_id as unique_field
+  from `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  where order_id is not null
+
+)
+
+select
+    unique_field,
+    count(*) as n_records
+
+from dbt_test__target
+group by unique_field
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m01:59:33.303108 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m01:59:33.306086 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m01:59:34.822455 [debug] [Thread-3 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:d575b891-7aa2-4ec9-823e-e6850a500fc1&page=queryresults
+[0m01:59:35.029438 [debug] [Thread-4 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:3afcbfb2-429b-4e3a-870b-475c0d1dae22&page=queryresults
+[0m01:59:35.042260 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:5ac14463-8a08-4948-b86b-aa41d0edc919&page=queryresults
+[0m01:59:35.180719 [debug] [Thread-3 (]: SQL status: OK in 0.356 seconds
+[0m01:59:35.429968 [debug] [Thread-1 (]: SQL status: OK in 0.385 seconds
+[0m01:59:35.432694 [debug] [Thread-4 (]: SQL status: OK in 0.401 seconds
+[0m01:59:35.995741 [info ] [Thread-3 (]: 3 of 5 PASS not_null_stg_order_items_order_id .................................. [[32mPASS[0m in 2.89s]
+[0m01:59:35.999885 [debug] [Thread-3 (]: Finished running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m01:59:36.216571 [info ] [Thread-4 (]: 4 of 5 PASS not_null_stg_orders_order_id ....................................... [[32mPASS[0m in 3.11s]
+[0m01:59:36.219209 [debug] [Thread-4 (]: Finished running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m01:59:36.261160 [info ] [Thread-1 (]: 5 of 5 PASS unique_stg_orders_order_id ......................................... [[32mPASS[0m in 3.15s]
+[0m01:59:36.263447 [debug] [Thread-1 (]: Finished running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m01:59:36.268002 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m01:59:36.270883 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m01:59:36.272097 [debug] [MainThread]: Connection 'list_gdgmedan2026' was properly closed.
+[0m01:59:36.272910 [debug] [MainThread]: Connection 'list_gdgmedan2026_cymbal_pets' was properly closed.
+[0m01:59:36.273678 [debug] [MainThread]: Connection 'model.aov_analysis.stg_orders' was properly closed.
+[0m01:59:36.274431 [debug] [MainThread]: Connection 'test.aov_analysis.unique_stg_orders_order_id.e3b841c71a' was properly closed.
+[0m01:59:36.275287 [debug] [MainThread]: Connection 'test.aov_analysis.not_null_stg_order_items_order_id.2063801f96' was properly closed.
+[0m01:59:36.276034 [debug] [MainThread]: Connection 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64' was properly closed.
+[0m01:59:36.276990 [info ] [MainThread]: 
+[0m01:59:36.278544 [info ] [MainThread]: Finished running 3 data tests, 2 view models in 0 hours 0 minutes and 15.82 seconds (15.82s).
+[0m01:59:36.284707 [debug] [MainThread]: Command end result
+[0m01:59:36.388503 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m01:59:36.391676 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m01:59:36.395040 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m01:59:36.404224 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\run_results.json
+[0m01:59:36.404794 [info ] [MainThread]: 
+[0m01:59:36.405502 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m01:59:36.406046 [info ] [MainThread]: 
+[0m01:59:36.406646 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m01:59:36.408168 [debug] [MainThread]: Command `dbt build` succeeded at 01:59:36.408012 after 26.09 seconds
+[0m01:59:36.408635 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0B4F68CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0B4BBD810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A0B4BBD630>]}
+[0m01:59:36.409115 [debug] [MainThread]: Flushing usage events
+[0m01:59:38.258691 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:00:55.727710 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DCBA72E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DCE34FED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DCE34FC50>]}
+
+
+============================== 02:00:55.750846 | c4878e1d-0b7c-4d46-996a-3b1b45ccabb9 ==============================
+[0m02:00:55.750846 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m02:00:55.755704 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'invocation_command': 'dbt build', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m02:00:55.759607 [debug] [MainThread]: Tracking: tracking
+[0m02:00:59.077237 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c4878e1d-0b7c-4d46-996a-3b1b45ccabb9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DCC1B2B10>]}
+[0m02:00:59.233577 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c4878e1d-0b7c-4d46-996a-3b1b45ccabb9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DCA2CF570>]}
+[0m02:00:59.236600 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m02:01:00.142334 [debug] [MainThread]: checksum: 88f1311236cf084cc998144e0fed4f78b9f08d88e369fec3630e2f2ccb4646d2, vars: {}, profile: aov_profile, target: dev, version: 1.13.0b1
+[0m02:01:00.455353 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m02:01:00.456357 [debug] [MainThread]: Partial parsing: added file: aov_analysis://models\marts\fct_order_analysis.sql
+[0m02:01:01.168563 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c4878e1d-0b7c-4d46-996a-3b1b45ccabb9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DDFEF7650>]}
+[0m02:01:01.342493 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m02:01:01.345592 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m02:01:01.398145 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m02:01:01.519712 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c4878e1d-0b7c-4d46-996a-3b1b45ccabb9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DE141D5E0>]}
+[0m02:01:01.520776 [info ] [MainThread]: Found 3 models, 3 data tests, 2 sources, 562 macros
+[0m02:01:01.525101 [info ] [MainThread]: 
+[0m02:01:01.525920 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m02:01:01.526833 [info ] [MainThread]: 
+[0m02:01:01.528255 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m02:01:01.537949 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026'
+[0m02:01:01.538710 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:01:07.674080 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026_cymbal_pets'
+[0m02:01:07.675792 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:01:09.520112 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c4878e1d-0b7c-4d46-996a-3b1b45ccabb9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DE125E0B0>]}
+[0m02:01:09.521634 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m02:01:09.539685 [debug] [Thread-2 (]: Began running node model.aov_analysis.stg_orders
+[0m02:01:09.540871 [debug] [Thread-1 (]: Began running node model.aov_analysis.stg_order_items
+[0m02:01:09.542195 [info ] [Thread-2 (]: 2 of 6 START sql view model cymbal_pets.stg_orders ............................. [RUN]
+[0m02:01:09.549233 [debug] [Thread-2 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_orders'
+[0m02:01:09.546876 [info ] [Thread-1 (]: 1 of 6 START sql view model cymbal_pets.stg_order_items ........................ [RUN]
+[0m02:01:09.551426 [debug] [Thread-2 (]: Began compiling node model.aov_analysis.stg_orders
+[0m02:01:09.554077 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_order_items'
+[0m02:01:09.582119 [debug] [Thread-2 (]: Writing injected SQL for node "model.aov_analysis.stg_orders"
+[0m02:01:09.584126 [debug] [Thread-1 (]: Began compiling node model.aov_analysis.stg_order_items
+[0m02:01:09.590086 [debug] [Thread-1 (]: Writing injected SQL for node "model.aov_analysis.stg_order_items"
+[0m02:01:09.592025 [debug] [Thread-2 (]: Began executing node model.aov_analysis.stg_orders
+[0m02:01:09.647991 [debug] [Thread-1 (]: Began executing node model.aov_analysis.stg_order_items
+[0m02:01:09.731716 [debug] [Thread-1 (]: Writing runtime sql for node "model.aov_analysis.stg_order_items"
+[0m02:01:09.733141 [debug] [Thread-2 (]: Writing runtime sql for node "model.aov_analysis.stg_orders"
+[0m02:01:09.735716 [debug] [Thread-1 (]: On model.aov_analysis.stg_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_order_items"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+  OPTIONS()
+  as -- models/staging/stg_order_items.sql
+SELECT
+  order_id,
+  product_id,
+  quantity,
+  price
+FROM `gdgmedan2026`.`cymbal_pets`.`order_items`;
+
+
+[0m02:01:09.737692 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m02:01:09.739220 [debug] [Thread-2 (]: On model.aov_analysis.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_orders"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  OPTIONS()
+  as -- models/staging/stg_orders.sql
+SELECT
+  order_id,
+  order_date,
+  order_type AS channel,
+  'Guest' AS customer_type
+FROM `gdgmedan2026`.`cymbal_pets`.`orders`;
+
+
+[0m02:01:09.742333 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m02:01:11.823748 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:7d776631-bcc3-4c27-ad55-f4e6e7f8b2ed&page=queryresults
+[0m02:01:11.828517 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:479e6d72-229c-4d24-add0-8d9684ab239d&page=queryresults
+[0m02:01:12.605933 [debug] [Thread-1 (]: SQL status: OK in 0.780 seconds
+[0m02:01:12.610626 [debug] [Thread-2 (]: SQL status: OK in 0.779 seconds
+[0m02:01:12.980113 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c4878e1d-0b7c-4d46-996a-3b1b45ccabb9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DE1A825B0>]}
+[0m02:01:12.981309 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c4878e1d-0b7c-4d46-996a-3b1b45ccabb9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DE1461490>]}
+[0m02:01:12.982903 [info ] [Thread-1 (]: 1 of 6 OK created sql view model cymbal_pets.stg_order_items ................... [[32mCREATE VIEW (0 processed)[0m in 3.42s]
+[0m02:01:12.986730 [debug] [Thread-1 (]: Finished running node model.aov_analysis.stg_order_items
+[0m02:01:12.984868 [info ] [Thread-2 (]: 2 of 6 OK created sql view model cymbal_pets.stg_orders ........................ [[32mCREATE VIEW (0 processed)[0m in 3.43s]
+[0m02:01:12.989262 [debug] [Thread-2 (]: Finished running node model.aov_analysis.stg_orders
+[0m02:01:12.991441 [debug] [Thread-3 (]: Began running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:01:12.995204 [debug] [Thread-1 (]: Began running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:01:12.993693 [info ] [Thread-3 (]: 3 of 6 START test not_null_stg_order_items_order_id ............................ [RUN]
+[0m02:01:12.997763 [debug] [Thread-4 (]: Began running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:01:13.000851 [debug] [Thread-3 (]: Acquiring new bigquery connection 'test.aov_analysis.not_null_stg_order_items_order_id.2063801f96'
+[0m02:01:12.998853 [info ] [Thread-1 (]: 5 of 6 START test unique_stg_orders_order_id ................................... [RUN]
+[0m02:01:13.005122 [debug] [Thread-3 (]: Began compiling node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:01:13.003151 [info ] [Thread-4 (]: 4 of 6 START test not_null_stg_orders_order_id ................................. [RUN]
+[0m02:01:13.011698 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.aov_analysis.stg_order_items, now test.aov_analysis.unique_stg_orders_order_id.e3b841c71a)
+[0m02:01:13.032852 [debug] [Thread-4 (]: Acquiring new bigquery connection 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64'
+[0m02:01:13.070130 [debug] [Thread-3 (]: Writing injected SQL for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m02:01:13.071624 [debug] [Thread-1 (]: Began compiling node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:01:13.073249 [debug] [Thread-4 (]: Began compiling node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:01:13.097211 [debug] [Thread-1 (]: Writing injected SQL for node "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"
+[0m02:01:13.116048 [debug] [Thread-4 (]: Writing injected SQL for node "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"
+[0m02:01:13.118169 [debug] [Thread-3 (]: Began executing node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:01:13.182982 [debug] [Thread-3 (]: Writing runtime sql for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m02:01:13.185743 [debug] [Thread-4 (]: Began executing node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:01:13.193409 [debug] [Thread-4 (]: Writing runtime sql for node "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"
+[0m02:01:13.195703 [debug] [Thread-1 (]: Began executing node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:01:13.201469 [debug] [Thread-1 (]: Writing runtime sql for node "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"
+[0m02:01:13.203482 [debug] [Thread-3 (]: On test.aov_analysis.not_null_stg_order_items_order_id.2063801f96: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:01:13.205900 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m02:01:13.208424 [debug] [Thread-4 (]: On test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:01:13.212728 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m02:01:13.216322 [debug] [Thread-1 (]: On test.aov_analysis.unique_stg_orders_order_id.e3b841c71a: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with dbt_test__target as (
+
+  select order_id as unique_field
+  from `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  where order_id is not null
+
+)
+
+select
+    unique_field,
+    count(*) as n_records
+
+from dbt_test__target
+group by unique_field
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:01:13.218665 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:01:15.236056 [debug] [Thread-4 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:fd2f0cfb-67eb-465b-911e-bb74b8fe69a6&page=queryresults
+[0m02:01:15.243988 [debug] [Thread-3 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:c18803c4-810c-48d7-b87d-ce768bd5a785&page=queryresults
+[0m02:01:15.542832 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:323c15a0-fca2-4545-939a-b645a08e5934&page=queryresults
+[0m02:01:15.646744 [debug] [Thread-4 (]: SQL status: OK in 0.410 seconds
+[0m02:01:15.653935 [debug] [Thread-3 (]: SQL status: OK in 0.409 seconds
+[0m02:01:15.903588 [debug] [Thread-1 (]: SQL status: OK in 0.359 seconds
+[0m02:01:16.443081 [info ] [Thread-4 (]: 4 of 6 PASS not_null_stg_orders_order_id ....................................... [[32mPASS[0m in 3.41s]
+[0m02:01:16.444492 [debug] [Thread-4 (]: Finished running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:01:16.462369 [info ] [Thread-3 (]: 3 of 6 PASS not_null_stg_order_items_order_id .................................. [[32mPASS[0m in 3.46s]
+[0m02:01:16.464359 [debug] [Thread-3 (]: Finished running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:01:16.752824 [info ] [Thread-1 (]: 5 of 6 PASS unique_stg_orders_order_id ......................................... [[32mPASS[0m in 3.74s]
+[0m02:01:16.756221 [debug] [Thread-1 (]: Finished running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:01:16.760129 [debug] [Thread-2 (]: Began running node model.aov_analysis.fct_order_analysis
+[0m02:01:16.763652 [info ] [Thread-2 (]: 6 of 6 START sql view model cymbal_pets.fct_order_analysis ..................... [RUN]
+[0m02:01:16.766112 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.aov_analysis.stg_orders, now model.aov_analysis.fct_order_analysis)
+[0m02:01:16.767593 [debug] [Thread-2 (]: Began compiling node model.aov_analysis.fct_order_analysis
+[0m02:01:16.779038 [debug] [Thread-2 (]: Writing injected SQL for node "model.aov_analysis.fct_order_analysis"
+[0m02:01:16.781524 [debug] [Thread-2 (]: Began executing node model.aov_analysis.fct_order_analysis
+[0m02:01:16.787190 [debug] [Thread-2 (]: Writing runtime sql for node "model.aov_analysis.fct_order_analysis"
+[0m02:01:16.792986 [debug] [Thread-2 (]: On model.aov_analysis.fct_order_analysis: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.fct_order_analysis"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`fct_order_analysis`
+  OPTIONS()
+  as -- models/marts/fct_order_analysis.sql
+WITH order_revenue AS (
+  SELECT
+    order_id,
+    SUM(quantity * price) AS order_revenue
+  FROM `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+  GROUP BY order_id
+),
+
+orders AS (
+  SELECT
+    order_id,
+    DATE_TRUNC(order_date, MONTH) AS month,
+    order_type AS channel
+  FROM `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+)
+SELECT
+  o.month,
+  o.channel,
+  SUM(or_rev.order_revenue) AS total_revenue,
+  COUNT(DISTINCT o.order_id) AS total_orders,
+  SAFE_DIVIDE(SUM(or_rev.order_revenue), COUNT(DISTINCT o.order_id)) AS aov
+FROM orders o
+JOIN order_revenue or_rev USING (order_id)
+GROUP BY month, channel
+ORDER BY month, channel;;
+
+
+[0m02:01:16.794653 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m02:01:17.938574 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:055c4b41-d0de-4891-a9e4-869e73aa977a&page=queryresults
+[0m02:01:17.940657 [error] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:055c4b41-d0de-4891-a9e4-869e73aa977a&page=queryresults
+[0m02:01:17.983563 [debug] [Thread-2 (]: Database Error in model fct_order_analysis (models\marts\fct_order_analysis.sql)
+  Syntax error: Unexpected ";" at [31:25]
+  compiled code at target\run\aov_analysis\models\marts\fct_order_analysis.sql
+[0m02:01:17.985246 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c4878e1d-0b7c-4d46-996a-3b1b45ccabb9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DE14BF750>]}
+[0m02:01:17.989208 [error] [Thread-2 (]: 6 of 6 ERROR creating sql view model cymbal_pets.fct_order_analysis ............ [[31mERROR[0m in 1.22s]
+[0m02:01:17.991697 [debug] [Thread-2 (]: Finished running node model.aov_analysis.fct_order_analysis
+[0m02:01:17.993156 [debug] [Thread-7 (]: Marking all children of 'model.aov_analysis.fct_order_analysis' to be skipped because of status 'error'.  Reason: Database Error in model fct_order_analysis (models\marts\fct_order_analysis.sql)
+  Syntax error: Unexpected ";" at [31:25]
+  compiled code at target\run\aov_analysis\models\marts\fct_order_analysis.sql.
+[0m02:01:17.996714 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m02:01:18.000406 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m02:01:18.001809 [debug] [MainThread]: Connection 'list_gdgmedan2026' was properly closed.
+[0m02:01:18.002532 [debug] [MainThread]: Connection 'list_gdgmedan2026_cymbal_pets' was properly closed.
+[0m02:01:18.006384 [debug] [MainThread]: Connection 'model.aov_analysis.fct_order_analysis' was properly closed.
+[0m02:01:18.007755 [debug] [MainThread]: Connection 'test.aov_analysis.unique_stg_orders_order_id.e3b841c71a' was properly closed.
+[0m02:01:18.008825 [debug] [MainThread]: Connection 'test.aov_analysis.not_null_stg_order_items_order_id.2063801f96' was properly closed.
+[0m02:01:18.009819 [debug] [MainThread]: Connection 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64' was properly closed.
+[0m02:01:18.011962 [info ] [MainThread]: 
+[0m02:01:18.013491 [info ] [MainThread]: Finished running 3 data tests, 3 view models in 0 hours 0 minutes and 16.48 seconds (16.48s).
+[0m02:01:18.020320 [debug] [MainThread]: Command end result
+[0m02:01:18.131020 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m02:01:18.135348 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m02:01:18.146157 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m02:01:18.165882 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\run_results.json
+[0m02:01:18.166896 [info ] [MainThread]: 
+[0m02:01:18.168350 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m02:01:18.173802 [info ] [MainThread]: 
+[0m02:01:18.175948 [error] [MainThread]: [[31mERROR[0m]: in model fct_order_analysis (models\marts\fct_order_analysis.sql)
+[0m02:01:18.177722 [error] [MainThread]:   Database Error in model fct_order_analysis (models\marts\fct_order_analysis.sql)
+  Syntax error: Unexpected ";" at [31:25]
+  compiled code at target\run\aov_analysis\models\marts\fct_order_analysis.sql
+[0m02:01:18.179386 [info ] [MainThread]: 
+[0m02:01:18.180993 [info ] [MainThread]:   compiled code at target\compiled\aov_analysis\models\marts\fct_order_analysis.sql
+[0m02:01:18.182404 [info ] [MainThread]: 
+[0m02:01:18.184239 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=1 SKIP=0 NO-OP=0 REUSED=0 TOTAL=6
+[0m02:01:18.191757 [debug] [MainThread]: Command `dbt build` failed at 02:01:18.191058 after 23.15 seconds
+[0m02:01:18.193086 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DE1C277F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DE1CDEBA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013DE147BED0>]}
+[0m02:01:18.194394 [debug] [MainThread]: Flushing usage events
+[0m02:01:20.699422 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:37:33.756933 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022AF35A2E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022AF5E7FED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022AF5E7FC50>]}
+
+
+============================== 02:37:33.799267 | 2b345c77-48f5-4cba-8e75-370c4f33b55a ==============================
+[0m02:37:33.799267 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m02:37:33.801904 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt build', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m02:37:33.802944 [debug] [MainThread]: Tracking: tracking
+[0m02:37:38.181831 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2b345c77-48f5-4cba-8e75-370c4f33b55a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022AF3CE2B10>]}
+[0m02:37:38.389370 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2b345c77-48f5-4cba-8e75-370c4f33b55a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022AF1DFF570>]}
+[0m02:37:38.391383 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m02:37:39.915175 [debug] [MainThread]: checksum: 88f1311236cf084cc998144e0fed4f78b9f08d88e369fec3630e2f2ccb4646d2, vars: {}, profile: aov_profile, target: dev, version: 1.13.0b1
+[0m02:37:40.714324 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m02:37:40.716093 [debug] [MainThread]: Partial parsing: updated file: aov_analysis://models\marts\fct_order_analysis.sql
+[0m02:37:41.708799 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '2b345c77-48f5-4cba-8e75-370c4f33b55a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022A88AAF550>]}
+[0m02:37:42.039640 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m02:37:42.047006 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m02:37:42.152615 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m02:37:42.259238 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '2b345c77-48f5-4cba-8e75-370c4f33b55a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022A88FE9400>]}
+[0m02:37:42.260596 [info ] [MainThread]: Found 3 models, 3 data tests, 2 sources, 562 macros
+[0m02:37:42.268886 [info ] [MainThread]: 
+[0m02:37:42.270202 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m02:37:42.271214 [info ] [MainThread]: 
+[0m02:37:42.272704 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m02:37:42.286789 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026'
+[0m02:37:42.288242 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:37:49.131338 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026_cymbal_pets'
+[0m02:37:49.132511 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:37:50.839392 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2b345c77-48f5-4cba-8e75-370c4f33b55a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022A88E2F5B0>]}
+[0m02:37:50.841720 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m02:37:50.866916 [debug] [Thread-1 (]: Began running node model.aov_analysis.stg_order_items
+[0m02:37:50.868295 [debug] [Thread-2 (]: Began running node model.aov_analysis.stg_orders
+[0m02:37:50.869633 [info ] [Thread-1 (]: 1 of 6 START sql view model cymbal_pets.stg_order_items ........................ [RUN]
+[0m02:37:50.873339 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_order_items'
+[0m02:37:50.874527 [debug] [Thread-1 (]: Began compiling node model.aov_analysis.stg_order_items
+[0m02:37:50.871543 [info ] [Thread-2 (]: 2 of 6 START sql view model cymbal_pets.stg_orders ............................. [RUN]
+[0m02:37:50.897789 [debug] [Thread-1 (]: Writing injected SQL for node "model.aov_analysis.stg_order_items"
+[0m02:37:50.899246 [debug] [Thread-2 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_orders'
+[0m02:37:50.900806 [debug] [Thread-2 (]: Began compiling node model.aov_analysis.stg_orders
+[0m02:37:50.906496 [debug] [Thread-2 (]: Writing injected SQL for node "model.aov_analysis.stg_orders"
+[0m02:37:50.908932 [debug] [Thread-1 (]: Began executing node model.aov_analysis.stg_order_items
+[0m02:37:50.984486 [debug] [Thread-2 (]: Began executing node model.aov_analysis.stg_orders
+[0m02:37:51.004806 [debug] [Thread-2 (]: Writing runtime sql for node "model.aov_analysis.stg_orders"
+[0m02:37:50.999346 [debug] [Thread-1 (]: Writing runtime sql for node "model.aov_analysis.stg_order_items"
+[0m02:37:51.017151 [debug] [Thread-2 (]: On model.aov_analysis.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_orders"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  OPTIONS()
+  as -- models/staging/stg_orders.sql
+SELECT
+  order_id,
+  order_date,
+  order_type AS channel,
+  'Guest' AS customer_type
+FROM `gdgmedan2026`.`cymbal_pets`.`orders`;
+
+
+[0m02:37:51.019102 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m02:37:51.023392 [debug] [Thread-1 (]: On model.aov_analysis.stg_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_order_items"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+  OPTIONS()
+  as -- models/staging/stg_order_items.sql
+SELECT
+  order_id,
+  product_id,
+  quantity,
+  price
+FROM `gdgmedan2026`.`cymbal_pets`.`order_items`;
+
+
+[0m02:37:51.024720 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m02:37:52.992554 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:eaaf54a6-e219-4241-bf29-3c437ef82301&page=queryresults
+[0m02:37:52.994307 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:9a1098b4-d350-4c8a-a96c-b4fabab0afdb&page=queryresults
+[0m02:37:53.734886 [debug] [Thread-2 (]: SQL status: OK in 0.739 seconds
+[0m02:37:53.744213 [debug] [Thread-1 (]: SQL status: OK in 0.747 seconds
+[0m02:37:54.215121 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2b345c77-48f5-4cba-8e75-370c4f33b55a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022A896E5E60>]}
+[0m02:37:54.216251 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2b345c77-48f5-4cba-8e75-370c4f33b55a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022A89030F50>]}
+[0m02:37:54.217965 [info ] [Thread-2 (]: 2 of 6 OK created sql view model cymbal_pets.stg_orders ........................ [[32mCREATE VIEW (0 processed)[0m in 3.31s]
+[0m02:37:54.221351 [debug] [Thread-2 (]: Finished running node model.aov_analysis.stg_orders
+[0m02:37:54.219469 [info ] [Thread-1 (]: 1 of 6 OK created sql view model cymbal_pets.stg_order_items ................... [[32mCREATE VIEW (0 processed)[0m in 3.34s]
+[0m02:37:54.223455 [debug] [Thread-3 (]: Began running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:37:54.224450 [debug] [Thread-4 (]: Began running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:37:54.226867 [debug] [Thread-1 (]: Finished running node model.aov_analysis.stg_order_items
+[0m02:37:54.228002 [info ] [Thread-3 (]: 3 of 6 START test not_null_stg_orders_order_id ................................. [RUN]
+[0m02:37:54.231485 [debug] [Thread-3 (]: Acquiring new bigquery connection 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64'
+[0m02:37:54.232707 [debug] [Thread-2 (]: Began running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:37:54.233753 [debug] [Thread-3 (]: Began compiling node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:37:54.229123 [info ] [Thread-4 (]: 4 of 6 START test unique_stg_orders_order_id ................................... [RUN]
+[0m02:37:54.235761 [info ] [Thread-2 (]: 5 of 6 START test not_null_stg_order_items_order_id ............................ [RUN]
+[0m02:37:54.273581 [debug] [Thread-4 (]: Acquiring new bigquery connection 'test.aov_analysis.unique_stg_orders_order_id.e3b841c71a'
+[0m02:37:54.288827 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.aov_analysis.stg_orders, now test.aov_analysis.not_null_stg_order_items_order_id.2063801f96)
+[0m02:37:54.296388 [debug] [Thread-3 (]: Writing injected SQL for node "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"
+[0m02:37:54.297566 [debug] [Thread-4 (]: Began compiling node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:37:54.298866 [debug] [Thread-2 (]: Began compiling node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:37:54.340551 [debug] [Thread-4 (]: Writing injected SQL for node "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"
+[0m02:37:54.343412 [debug] [Thread-2 (]: Writing injected SQL for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m02:37:54.344671 [debug] [Thread-3 (]: Began executing node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:37:54.393765 [debug] [Thread-3 (]: Writing runtime sql for node "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"
+[0m02:37:54.395183 [debug] [Thread-4 (]: Began executing node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:37:54.401265 [debug] [Thread-4 (]: Writing runtime sql for node "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"
+[0m02:37:54.402633 [debug] [Thread-2 (]: Began executing node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:37:54.408250 [debug] [Thread-2 (]: Writing runtime sql for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m02:37:54.410093 [debug] [Thread-3 (]: On test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:37:54.411883 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m02:37:54.416569 [debug] [Thread-4 (]: On test.aov_analysis.unique_stg_orders_order_id.e3b841c71a: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with dbt_test__target as (
+
+  select order_id as unique_field
+  from `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  where order_id is not null
+
+)
+
+select
+    unique_field,
+    count(*) as n_records
+
+from dbt_test__target
+group by unique_field
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:37:54.418191 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m02:37:54.421932 [debug] [Thread-2 (]: On test.aov_analysis.not_null_stg_order_items_order_id.2063801f96: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:37:54.423525 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m02:37:56.524329 [debug] [Thread-3 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:fa0dd951-c531-4e4c-86ff-10e9a6f68601&page=queryresults
+[0m02:37:56.563628 [debug] [Thread-4 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:32d24f7a-6854-4049-98a4-0fc33b351866&page=queryresults
+[0m02:37:56.594342 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:8a38702e-bc9e-4442-9e92-0a13b15cf73b&page=queryresults
+[0m02:37:56.913118 [debug] [Thread-4 (]: SQL status: OK in 0.348 seconds
+[0m02:37:56.944113 [debug] [Thread-3 (]: SQL status: OK in 0.418 seconds
+[0m02:37:56.950417 [debug] [Thread-2 (]: SQL status: OK in 0.355 seconds
+[0m02:37:57.760279 [info ] [Thread-4 (]: 4 of 6 PASS unique_stg_orders_order_id ......................................... [[32mPASS[0m in 3.49s]
+[0m02:37:57.767238 [debug] [Thread-4 (]: Finished running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:37:57.765258 [info ] [Thread-3 (]: 3 of 6 PASS not_null_stg_orders_order_id ....................................... [[32mPASS[0m in 3.53s]
+[0m02:37:57.772352 [debug] [Thread-3 (]: Finished running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:37:57.778063 [info ] [Thread-2 (]: 5 of 6 PASS not_null_stg_order_items_order_id .................................. [[32mPASS[0m in 3.49s]
+[0m02:37:57.780952 [debug] [Thread-2 (]: Finished running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:37:57.782853 [debug] [Thread-1 (]: Began running node model.aov_analysis.fct_order_analysis
+[0m02:37:57.784448 [info ] [Thread-1 (]: 6 of 6 START sql view model cymbal_pets.fct_order_analysis ..................... [RUN]
+[0m02:37:57.787248 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.aov_analysis.stg_order_items, now model.aov_analysis.fct_order_analysis)
+[0m02:37:57.790297 [debug] [Thread-1 (]: Began compiling node model.aov_analysis.fct_order_analysis
+[0m02:37:57.799561 [debug] [Thread-1 (]: Writing injected SQL for node "model.aov_analysis.fct_order_analysis"
+[0m02:37:57.802925 [debug] [Thread-1 (]: Began executing node model.aov_analysis.fct_order_analysis
+[0m02:37:57.811974 [debug] [Thread-1 (]: Writing runtime sql for node "model.aov_analysis.fct_order_analysis"
+[0m02:37:57.815871 [debug] [Thread-1 (]: On model.aov_analysis.fct_order_analysis: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.fct_order_analysis"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`fct_order_analysis`
+  OPTIONS()
+  as -- models/marts/fct_order_analysis.sql
+WITH order_revenue AS (
+  SELECT
+    order_id,
+    SUM(quantity * price) AS order_revenue
+  FROM `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+  GROUP BY order_id
+),
+
+orders AS (
+  SELECT
+    order_id,
+    DATE_TRUNC(order_date, MONTH) AS month,
+    order_type AS channel
+  FROM `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+)
+SELECT
+  o.month,
+  o.channel,
+  SUM(or_rev.order_revenue) AS total_revenue,
+  COUNT(DISTINCT o.order_id) AS total_orders,
+  SAFE_DIVIDE(SUM(or_rev.order_revenue), COUNT(DISTINCT o.order_id)) AS aov
+FROM orders o
+JOIN order_revenue or_rev USING (order_id)
+GROUP BY month, channel
+ORDER BY month, channel;
+
+
+[0m02:37:57.818107 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:37:59.737003 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:6ed13bf3-ae3d-4df5-b118-3312bd39ea7a&page=queryresults
+[0m02:38:00.061593 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:6ed13bf3-ae3d-4df5-b118-3312bd39ea7a&page=queryresults
+[0m02:38:00.311320 [debug] [Thread-1 (]: Database Error in model fct_order_analysis (models\marts\fct_order_analysis.sql)
+  Unrecognized name: order_type; Did you mean order_date? at [19:5]
+  compiled code at target\run\aov_analysis\models\marts\fct_order_analysis.sql
+[0m02:38:00.313605 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2b345c77-48f5-4cba-8e75-370c4f33b55a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022A8908F6A0>]}
+[0m02:38:00.316451 [error] [Thread-1 (]: 6 of 6 ERROR creating sql view model cymbal_pets.fct_order_analysis ............ [[31mERROR[0m in 2.53s]
+[0m02:38:00.319568 [debug] [Thread-1 (]: Finished running node model.aov_analysis.fct_order_analysis
+[0m02:38:00.323112 [debug] [Thread-7 (]: Marking all children of 'model.aov_analysis.fct_order_analysis' to be skipped because of status 'error'.  Reason: Database Error in model fct_order_analysis (models\marts\fct_order_analysis.sql)
+  Unrecognized name: order_type; Did you mean order_date? at [19:5]
+  compiled code at target\run\aov_analysis\models\marts\fct_order_analysis.sql.
+[0m02:38:00.329677 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m02:38:00.332946 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m02:38:00.334547 [debug] [MainThread]: Connection 'list_gdgmedan2026' was properly closed.
+[0m02:38:00.336116 [debug] [MainThread]: Connection 'list_gdgmedan2026_cymbal_pets' was properly closed.
+[0m02:38:00.337925 [debug] [MainThread]: Connection 'model.aov_analysis.fct_order_analysis' was properly closed.
+[0m02:38:00.339728 [debug] [MainThread]: Connection 'test.aov_analysis.not_null_stg_order_items_order_id.2063801f96' was properly closed.
+[0m02:38:00.341450 [debug] [MainThread]: Connection 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64' was properly closed.
+[0m02:38:00.342954 [debug] [MainThread]: Connection 'test.aov_analysis.unique_stg_orders_order_id.e3b841c71a' was properly closed.
+[0m02:38:00.344811 [info ] [MainThread]: 
+[0m02:38:00.346748 [info ] [MainThread]: Finished running 3 data tests, 3 view models in 0 hours 0 minutes and 18.07 seconds (18.07s).
+[0m02:38:00.357561 [debug] [MainThread]: Command end result
+[0m02:38:00.648622 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m02:38:00.660451 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m02:38:00.674112 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m02:38:00.702964 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\run_results.json
+[0m02:38:00.704418 [info ] [MainThread]: 
+[0m02:38:00.705872 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m02:38:00.707546 [info ] [MainThread]: 
+[0m02:38:00.709223 [error] [MainThread]: [[31mERROR[0m]: in model fct_order_analysis (models\marts\fct_order_analysis.sql)
+[0m02:38:00.711816 [error] [MainThread]:   Database Error in model fct_order_analysis (models\marts\fct_order_analysis.sql)
+  Unrecognized name: order_type; Did you mean order_date? at [19:5]
+  compiled code at target\run\aov_analysis\models\marts\fct_order_analysis.sql
+[0m02:38:00.714291 [info ] [MainThread]: 
+[0m02:38:00.716053 [info ] [MainThread]:   compiled code at target\compiled\aov_analysis\models\marts\fct_order_analysis.sql
+[0m02:38:00.718150 [info ] [MainThread]: 
+[0m02:38:00.720834 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=1 SKIP=0 NO-OP=0 REUSED=0 TOTAL=6
+[0m02:38:00.725338 [debug] [MainThread]: Command `dbt build` failed at 02:38:00.724874 after 27.60 seconds
+[0m02:38:00.727325 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022A8985A210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022A89916840>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022A88EEF1D0>]}
+[0m02:38:00.730081 [debug] [MainThread]: Flushing usage events
+[0m02:38:03.347278 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:40:17.825066 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002623BA02E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002623E2CFED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002623E2CFC50>]}
+
+
+============================== 02:40:17.847918 | c0ad6121-58a8-497d-bea4-9aea8cf266a8 ==============================
+[0m02:40:17.847918 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m02:40:17.852262 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt build', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m02:40:17.853944 [debug] [MainThread]: Tracking: tracking
+[0m02:40:22.963525 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c0ad6121-58a8-497d-bea4-9aea8cf266a8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002623C142B10>]}
+[0m02:40:23.231700 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c0ad6121-58a8-497d-bea4-9aea8cf266a8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002623A27F570>]}
+[0m02:40:23.234432 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m02:40:24.770081 [debug] [MainThread]: checksum: 88f1311236cf084cc998144e0fed4f78b9f08d88e369fec3630e2f2ccb4646d2, vars: {}, profile: aov_profile, target: dev, version: 1.13.0b1
+[0m02:40:25.284669 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m02:40:25.286788 [debug] [MainThread]: Partial parsing: updated file: aov_analysis://models\marts\fct_order_analysis.sql
+[0m02:40:26.505414 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c0ad6121-58a8-497d-bea4-9aea8cf266a8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026250E23550>]}
+[0m02:40:27.194814 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m02:40:27.202441 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m02:40:27.307889 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m02:40:27.425091 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c0ad6121-58a8-497d-bea4-9aea8cf266a8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026251365400>]}
+[0m02:40:27.427475 [info ] [MainThread]: Found 3 models, 3 data tests, 2 sources, 562 macros
+[0m02:40:27.433965 [info ] [MainThread]: 
+[0m02:40:27.435208 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m02:40:27.436226 [info ] [MainThread]: 
+[0m02:40:27.437694 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m02:40:27.452998 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026'
+[0m02:40:27.454813 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:40:34.511215 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026_cymbal_pets'
+[0m02:40:34.512405 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:40:36.417512 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c0ad6121-58a8-497d-bea4-9aea8cf266a8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002625119F5B0>]}
+[0m02:40:36.418916 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m02:40:36.436622 [debug] [Thread-1 (]: Began running node model.aov_analysis.stg_order_items
+[0m02:40:36.438101 [debug] [Thread-2 (]: Began running node model.aov_analysis.stg_orders
+[0m02:40:36.439396 [info ] [Thread-1 (]: 1 of 6 START sql view model cymbal_pets.stg_order_items ........................ [RUN]
+[0m02:40:36.442590 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_order_items'
+[0m02:40:36.443649 [debug] [Thread-1 (]: Began compiling node model.aov_analysis.stg_order_items
+[0m02:40:36.440887 [info ] [Thread-2 (]: 2 of 6 START sql view model cymbal_pets.stg_orders ............................. [RUN]
+[0m02:40:36.463460 [debug] [Thread-1 (]: Writing injected SQL for node "model.aov_analysis.stg_order_items"
+[0m02:40:36.466545 [debug] [Thread-2 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_orders'
+[0m02:40:36.470101 [debug] [Thread-2 (]: Began compiling node model.aov_analysis.stg_orders
+[0m02:40:36.475523 [debug] [Thread-2 (]: Writing injected SQL for node "model.aov_analysis.stg_orders"
+[0m02:40:36.477404 [debug] [Thread-1 (]: Began executing node model.aov_analysis.stg_order_items
+[0m02:40:36.534786 [debug] [Thread-2 (]: Began executing node model.aov_analysis.stg_orders
+[0m02:40:36.593577 [debug] [Thread-2 (]: Writing runtime sql for node "model.aov_analysis.stg_orders"
+[0m02:40:36.595429 [debug] [Thread-1 (]: Writing runtime sql for node "model.aov_analysis.stg_order_items"
+[0m02:40:36.598717 [debug] [Thread-2 (]: On model.aov_analysis.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_orders"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  OPTIONS()
+  as -- models/staging/stg_orders.sql
+SELECT
+  order_id,
+  order_date,
+  order_type AS channel,
+  'Guest' AS customer_type
+FROM `gdgmedan2026`.`cymbal_pets`.`orders`;
+
+
+[0m02:40:36.601022 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m02:40:36.602583 [debug] [Thread-1 (]: On model.aov_analysis.stg_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_order_items"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+  OPTIONS()
+  as -- models/staging/stg_order_items.sql
+SELECT
+  order_id,
+  product_id,
+  quantity,
+  price
+FROM `gdgmedan2026`.`cymbal_pets`.`order_items`;
+
+
+[0m02:40:36.605847 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m02:40:38.673244 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:84219f34-14a4-41bb-a736-6e8e4d14ab9d&page=queryresults
+[0m02:40:38.691410 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:a54a2b3d-7d48-4f9c-aa60-7e3644cc47cd&page=queryresults
+[0m02:40:39.378438 [debug] [Thread-2 (]: SQL status: OK in 0.704 seconds
+[0m02:40:39.437508 [debug] [Thread-1 (]: SQL status: OK in 0.745 seconds
+[0m02:40:39.819117 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c0ad6121-58a8-497d-bea4-9aea8cf266a8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000262519C29C0>]}
+[0m02:40:39.820403 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c0ad6121-58a8-497d-bea4-9aea8cf266a8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000262513A16D0>]}
+[0m02:40:39.822642 [info ] [Thread-1 (]: 1 of 6 OK created sql view model cymbal_pets.stg_order_items ................... [[32mCREATE VIEW (0 processed)[0m in 3.37s]
+[0m02:40:39.831220 [debug] [Thread-1 (]: Finished running node model.aov_analysis.stg_order_items
+[0m02:40:39.826042 [info ] [Thread-2 (]: 2 of 6 OK created sql view model cymbal_pets.stg_orders ........................ [[32mCREATE VIEW (0 processed)[0m in 3.35s]
+[0m02:40:39.834799 [debug] [Thread-2 (]: Finished running node model.aov_analysis.stg_orders
+[0m02:40:39.837151 [debug] [Thread-3 (]: Began running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:40:39.842691 [debug] [Thread-4 (]: Began running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:40:39.845564 [debug] [Thread-1 (]: Began running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:40:39.840282 [info ] [Thread-3 (]: 3 of 6 START test not_null_stg_order_items_order_id ............................ [RUN]
+[0m02:40:39.860383 [debug] [Thread-3 (]: Acquiring new bigquery connection 'test.aov_analysis.not_null_stg_order_items_order_id.2063801f96'
+[0m02:40:39.850714 [info ] [Thread-4 (]: 4 of 6 START test not_null_stg_orders_order_id ................................. [RUN]
+[0m02:40:39.866917 [debug] [Thread-3 (]: Began compiling node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:40:39.853990 [info ] [Thread-1 (]: 5 of 6 START test unique_stg_orders_order_id ................................... [RUN]
+[0m02:40:39.872066 [debug] [Thread-4 (]: Acquiring new bigquery connection 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64'
+[0m02:40:39.903180 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.aov_analysis.stg_order_items, now test.aov_analysis.unique_stg_orders_order_id.e3b841c71a)
+[0m02:40:39.953258 [debug] [Thread-4 (]: Began compiling node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:40:39.988829 [debug] [Thread-3 (]: Writing injected SQL for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m02:40:39.991953 [debug] [Thread-1 (]: Began compiling node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:40:40.078499 [debug] [Thread-4 (]: Writing injected SQL for node "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"
+[0m02:40:40.081280 [debug] [Thread-3 (]: Began executing node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:40:40.107083 [debug] [Thread-1 (]: Writing injected SQL for node "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"
+[0m02:40:40.204054 [debug] [Thread-3 (]: Writing runtime sql for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m02:40:40.205344 [debug] [Thread-4 (]: Began executing node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:40:40.211849 [debug] [Thread-4 (]: Writing runtime sql for node "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"
+[0m02:40:40.214223 [debug] [Thread-1 (]: Began executing node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:40:40.223719 [debug] [Thread-1 (]: Writing runtime sql for node "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"
+[0m02:40:40.226283 [debug] [Thread-3 (]: On test.aov_analysis.not_null_stg_order_items_order_id.2063801f96: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:40:40.228595 [debug] [Thread-4 (]: On test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:40:40.231276 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m02:40:40.237152 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m02:40:40.243663 [debug] [Thread-1 (]: On test.aov_analysis.unique_stg_orders_order_id.e3b841c71a: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with dbt_test__target as (
+
+  select order_id as unique_field
+  from `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  where order_id is not null
+
+)
+
+select
+    unique_field,
+    count(*) as n_records
+
+from dbt_test__target
+group by unique_field
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:40:40.248364 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:40:42.600329 [debug] [Thread-3 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:9031f75b-d630-4466-88b6-28bbdbf900f2&page=queryresults
+[0m02:40:42.620099 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:1386b9d5-83a3-439e-beca-d9ac850f2a0a&page=queryresults
+[0m02:40:42.640251 [debug] [Thread-4 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:f32a7a64-78b7-490b-ab36-6ccd5a0f918f&page=queryresults
+[0m02:40:42.977684 [debug] [Thread-3 (]: SQL status: OK in 0.375 seconds
+[0m02:40:43.023888 [debug] [Thread-4 (]: SQL status: OK in 0.382 seconds
+[0m02:40:43.108708 [debug] [Thread-1 (]: SQL status: OK in 0.486 seconds
+[0m02:40:43.864172 [info ] [Thread-4 (]: 4 of 6 PASS not_null_stg_orders_order_id ....................................... [[32mPASS[0m in 3.99s]
+[0m02:40:43.868226 [debug] [Thread-4 (]: Finished running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:40:43.872655 [info ] [Thread-1 (]: 5 of 6 PASS unique_stg_orders_order_id ......................................... [[32mPASS[0m in 3.97s]
+[0m02:40:43.875262 [debug] [Thread-1 (]: Finished running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:40:43.955898 [info ] [Thread-3 (]: 3 of 6 PASS not_null_stg_order_items_order_id .................................. [[32mPASS[0m in 4.10s]
+[0m02:40:43.960219 [debug] [Thread-3 (]: Finished running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:40:43.964370 [debug] [Thread-2 (]: Began running node model.aov_analysis.fct_order_analysis
+[0m02:40:43.967325 [info ] [Thread-2 (]: 6 of 6 START sql view model cymbal_pets.fct_order_analysis ..................... [RUN]
+[0m02:40:43.970392 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.aov_analysis.stg_orders, now model.aov_analysis.fct_order_analysis)
+[0m02:40:43.972857 [debug] [Thread-2 (]: Began compiling node model.aov_analysis.fct_order_analysis
+[0m02:40:43.982550 [debug] [Thread-2 (]: Writing injected SQL for node "model.aov_analysis.fct_order_analysis"
+[0m02:40:43.986031 [debug] [Thread-2 (]: Began executing node model.aov_analysis.fct_order_analysis
+[0m02:40:43.999691 [debug] [Thread-2 (]: Writing runtime sql for node "model.aov_analysis.fct_order_analysis"
+[0m02:40:44.002562 [debug] [Thread-2 (]: On model.aov_analysis.fct_order_analysis: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.fct_order_analysis"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`fct_order_analysis`
+  OPTIONS()
+  as -- models/marts/fct_order_analysis.sql
+WITH order_revenue AS (
+  SELECT
+    order_id,
+    SUM(quantity * price) AS order_revenue
+  FROM `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+  GROUP BY order_id
+),
+
+orders AS (
+  SELECT
+    order_id,
+    DATE_TRUNC(order_date, MONTH) AS month,
+    channel
+  FROM `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+)
+SELECT
+  o.month,
+  o.channel,
+  SUM(or_rev.order_revenue) AS total_revenue,
+  COUNT(DISTINCT o.order_id) AS total_orders,
+  SAFE_DIVIDE(SUM(or_rev.order_revenue), COUNT(DISTINCT o.order_id)) AS aov
+FROM orders o
+JOIN order_revenue or_rev USING (order_id)
+GROUP BY month, channel
+ORDER BY month, channel;
+
+
+[0m02:40:44.005194 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m02:40:46.333819 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:809ea556-bda5-4576-98fa-4fed980f63b9&page=queryresults
+[0m02:40:47.125108 [debug] [Thread-2 (]: SQL status: OK in 0.789 seconds
+[0m02:40:47.133699 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c0ad6121-58a8-497d-bea4-9aea8cf266a8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000262513FF120>]}
+[0m02:40:47.135337 [info ] [Thread-2 (]: 6 of 6 OK created sql view model cymbal_pets.fct_order_analysis ................ [[32mCREATE VIEW (0 processed)[0m in 3.16s]
+[0m02:40:47.137567 [debug] [Thread-2 (]: Finished running node model.aov_analysis.fct_order_analysis
+[0m02:40:47.142316 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m02:40:47.146186 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m02:40:47.147059 [debug] [MainThread]: Connection 'list_gdgmedan2026' was properly closed.
+[0m02:40:47.147823 [debug] [MainThread]: Connection 'list_gdgmedan2026_cymbal_pets' was properly closed.
+[0m02:40:47.148531 [debug] [MainThread]: Connection 'test.aov_analysis.unique_stg_orders_order_id.e3b841c71a' was properly closed.
+[0m02:40:47.149263 [debug] [MainThread]: Connection 'model.aov_analysis.fct_order_analysis' was properly closed.
+[0m02:40:47.149978 [debug] [MainThread]: Connection 'test.aov_analysis.not_null_stg_order_items_order_id.2063801f96' was properly closed.
+[0m02:40:47.150680 [debug] [MainThread]: Connection 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64' was properly closed.
+[0m02:40:47.151574 [info ] [MainThread]: 
+[0m02:40:47.152891 [info ] [MainThread]: Finished running 3 data tests, 3 view models in 0 hours 0 minutes and 19.71 seconds (19.71s).
+[0m02:40:47.162575 [debug] [MainThread]: Command end result
+[0m02:40:47.293588 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m02:40:47.305109 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m02:40:47.313761 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m02:40:47.338469 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\run_results.json
+[0m02:40:47.340280 [info ] [MainThread]: 
+[0m02:40:47.342007 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m02:40:47.343419 [info ] [MainThread]: 
+[0m02:40:47.345200 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=6
+[0m02:40:47.349754 [debug] [MainThread]: Command `dbt build` succeeded at 02:40:47.349346 after 30.28 seconds
+[0m02:40:47.351225 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026251B63570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000262513DF1D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000262513BBED0>]}
+[0m02:40:47.352245 [debug] [MainThread]: Flushing usage events
+[0m02:40:49.663045 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:45:26.218729 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6CB9F2E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6CE2CFED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6CE2CFC50>]}
+
+
+============================== 02:45:26.231197 | 9eefd264-42ed-4646-9f14-23f0132dfc8e ==============================
+[0m02:45:26.231197 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m02:45:26.232716 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt build', 'log_path': 'D:\\Gilang\\kelas\\Google\\GDG2026\\agentic-data-labs\\dbt\\logs'}
+[0m02:45:26.233651 [debug] [MainThread]: Tracking: tracking
+[0m02:45:30.307413 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '9eefd264-42ed-4646-9f14-23f0132dfc8e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6CC132B10>]}
+[0m02:45:30.518539 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '9eefd264-42ed-4646-9f14-23f0132dfc8e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6CA24F570>]}
+[0m02:45:30.520341 [info ] [MainThread]: Registered adapter: bigquery=1.12.4
+[0m02:45:32.060585 [debug] [MainThread]: checksum: 88f1311236cf084cc998144e0fed4f78b9f08d88e369fec3630e2f2ccb4646d2, vars: {}, profile: aov_profile, target: dev, version: 1.13.0b1
+[0m02:45:32.543744 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m02:45:32.544832 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m02:45:32.545544 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m02:45:32.570466 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '9eefd264-42ed-4646-9f14-23f0132dfc8e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6E0E4F850>]}
+[0m02:45:32.974760 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m02:45:32.981444 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m02:45:33.087292 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m02:45:33.180921 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '9eefd264-42ed-4646-9f14-23f0132dfc8e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6E11587D0>]}
+[0m02:45:33.182197 [info ] [MainThread]: Found 3 models, 3 data tests, 2 sources, 562 macros
+[0m02:45:33.188814 [info ] [MainThread]: 
+[0m02:45:33.189980 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m02:45:33.191067 [info ] [MainThread]: 
+[0m02:45:33.192838 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m02:45:33.204925 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026'
+[0m02:45:33.206335 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:45:39.982206 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_gdgmedan2026_cymbal_pets'
+[0m02:45:39.984420 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m02:45:41.770951 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '9eefd264-42ed-4646-9f14-23f0132dfc8e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6E1261010>]}
+[0m02:45:41.772961 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m02:45:41.798036 [debug] [Thread-2 (]: Began running node model.aov_analysis.stg_orders
+[0m02:45:41.799275 [debug] [Thread-1 (]: Began running node model.aov_analysis.stg_order_items
+[0m02:45:41.800696 [info ] [Thread-2 (]: 2 of 6 START sql view model cymbal_pets.stg_orders ............................. [RUN]
+[0m02:45:41.803797 [debug] [Thread-2 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_orders'
+[0m02:45:41.804838 [debug] [Thread-2 (]: Began compiling node model.aov_analysis.stg_orders
+[0m02:45:41.802098 [info ] [Thread-1 (]: 1 of 6 START sql view model cymbal_pets.stg_order_items ........................ [RUN]
+[0m02:45:41.835731 [debug] [Thread-2 (]: Writing injected SQL for node "model.aov_analysis.stg_orders"
+[0m02:45:41.837325 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.aov_analysis.stg_order_items'
+[0m02:45:41.838811 [debug] [Thread-1 (]: Began compiling node model.aov_analysis.stg_order_items
+[0m02:45:41.843654 [debug] [Thread-1 (]: Writing injected SQL for node "model.aov_analysis.stg_order_items"
+[0m02:45:41.845352 [debug] [Thread-2 (]: Began executing node model.aov_analysis.stg_orders
+[0m02:45:41.857802 [debug] [Thread-1 (]: Began executing node model.aov_analysis.stg_order_items
+[0m02:45:41.964291 [debug] [Thread-2 (]: Writing runtime sql for node "model.aov_analysis.stg_orders"
+[0m02:45:41.967656 [debug] [Thread-1 (]: Writing runtime sql for node "model.aov_analysis.stg_order_items"
+[0m02:45:41.970004 [debug] [Thread-2 (]: On model.aov_analysis.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_orders"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  OPTIONS()
+  as -- models/staging/stg_orders.sql
+SELECT
+  order_id,
+  order_date,
+  order_type AS channel,
+  'Guest' AS customer_type
+FROM `gdgmedan2026`.`cymbal_pets`.`orders`;
+
+
+[0m02:45:41.971599 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m02:45:41.972757 [debug] [Thread-1 (]: On model.aov_analysis.stg_order_items: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.stg_order_items"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+  OPTIONS()
+  as -- models/staging/stg_order_items.sql
+SELECT
+  order_id,
+  product_id,
+  quantity,
+  price
+FROM `gdgmedan2026`.`cymbal_pets`.`order_items`;
+
+
+[0m02:45:41.975222 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m02:45:43.998448 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:52cf8679-ea45-4a88-8144-eb56377738fd&page=queryresults
+[0m02:45:44.007602 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:fdd68cfb-0916-47d1-9514-8f3ddad53087&page=queryresults
+[0m02:45:44.759166 [debug] [Thread-2 (]: SQL status: OK in 0.750 seconds
+[0m02:45:44.762240 [debug] [Thread-1 (]: SQL status: OK in 0.762 seconds
+[0m02:45:45.045218 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9eefd264-42ed-4646-9f14-23f0132dfc8e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6E1876D00>]}
+[0m02:45:45.046312 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9eefd264-42ed-4646-9f14-23f0132dfc8e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6E126C350>]}
+[0m02:45:45.047980 [info ] [Thread-2 (]: 2 of 6 OK created sql view model cymbal_pets.stg_orders ........................ [[32mCREATE VIEW (0 processed)[0m in 3.23s]
+[0m02:45:45.051182 [debug] [Thread-2 (]: Finished running node model.aov_analysis.stg_orders
+[0m02:45:45.049476 [info ] [Thread-1 (]: 1 of 6 OK created sql view model cymbal_pets.stg_order_items ................... [[32mCREATE VIEW (0 processed)[0m in 3.21s]
+[0m02:45:45.053448 [debug] [Thread-1 (]: Finished running node model.aov_analysis.stg_order_items
+[0m02:45:45.055486 [debug] [Thread-2 (]: Began running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:45:45.057070 [debug] [Thread-3 (]: Began running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:45:45.058237 [debug] [Thread-4 (]: Began running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:45:45.059233 [info ] [Thread-2 (]: 5 of 6 START test unique_stg_orders_order_id ................................... [RUN]
+[0m02:45:45.061122 [info ] [Thread-3 (]: 3 of 6 START test not_null_stg_order_items_order_id ............................ [RUN]
+[0m02:45:45.064697 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.aov_analysis.stg_orders, now test.aov_analysis.unique_stg_orders_order_id.e3b841c71a)
+[0m02:45:45.062506 [info ] [Thread-4 (]: 4 of 6 START test not_null_stg_orders_order_id ................................. [RUN]
+[0m02:45:45.067687 [debug] [Thread-3 (]: Acquiring new bigquery connection 'test.aov_analysis.not_null_stg_order_items_order_id.2063801f96'
+[0m02:45:45.068952 [debug] [Thread-2 (]: Began compiling node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:45:45.070495 [debug] [Thread-4 (]: Acquiring new bigquery connection 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64'
+[0m02:45:45.123627 [debug] [Thread-4 (]: Began compiling node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:45:45.116152 [debug] [Thread-2 (]: Writing injected SQL for node "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"
+[0m02:45:45.072001 [debug] [Thread-3 (]: Began compiling node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:45:45.230356 [debug] [Thread-4 (]: Writing injected SQL for node "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"
+[0m02:45:45.235159 [debug] [Thread-3 (]: Writing injected SQL for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m02:45:45.238045 [debug] [Thread-2 (]: Began executing node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:45:45.296093 [debug] [Thread-4 (]: Began executing node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:45:45.322466 [debug] [Thread-4 (]: Writing runtime sql for node "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"
+[0m02:45:45.324182 [debug] [Thread-2 (]: Writing runtime sql for node "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"
+[0m02:45:45.325811 [debug] [Thread-3 (]: Began executing node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:45:45.331001 [debug] [Thread-3 (]: Writing runtime sql for node "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"
+[0m02:45:45.333305 [debug] [Thread-4 (]: On test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:45:45.335928 [debug] [Thread-2 (]: On test.aov_analysis.unique_stg_orders_order_id.e3b841c71a: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.unique_stg_orders_order_id.e3b841c71a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with dbt_test__target as (
+
+  select order_id as unique_field
+  from `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+  where order_id is not null
+
+)
+
+select
+    unique_field,
+    count(*) as n_records
+
+from dbt_test__target
+group by unique_field
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:45:45.338279 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m02:45:45.340566 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m02:45:45.342877 [debug] [Thread-3 (]: On test.aov_analysis.not_null_stg_order_items_order_id.2063801f96: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "test.aov_analysis.not_null_stg_order_items_order_id.2063801f96"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m02:45:45.349095 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m02:45:47.357350 [debug] [Thread-3 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:8f3c02e7-124a-40ac-b894-355380fedb1e&page=queryresults
+[0m02:45:47.402192 [debug] [Thread-4 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:7b4edc9e-66bb-4e66-a286-6f0ea974c3bb&page=queryresults
+[0m02:45:47.680159 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:da28c598-a637-459c-902f-312f0cf17aca&page=queryresults
+[0m02:45:47.709451 [debug] [Thread-3 (]: SQL status: OK in 0.351 seconds
+[0m02:45:47.753931 [debug] [Thread-4 (]: SQL status: OK in 0.351 seconds
+[0m02:45:48.105429 [debug] [Thread-2 (]: SQL status: OK in 0.424 seconds
+[0m02:45:48.492231 [info ] [Thread-3 (]: 3 of 6 PASS not_null_stg_order_items_order_id .................................. [[32mPASS[0m in 3.42s]
+[0m02:45:48.494722 [debug] [Thread-3 (]: Finished running node test.aov_analysis.not_null_stg_order_items_order_id.2063801f96
+[0m02:45:48.582076 [info ] [Thread-4 (]: 4 of 6 PASS not_null_stg_orders_order_id ....................................... [[32mPASS[0m in 3.51s]
+[0m02:45:48.584115 [debug] [Thread-4 (]: Finished running node test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64
+[0m02:45:48.885589 [info ] [Thread-2 (]: 5 of 6 PASS unique_stg_orders_order_id ......................................... [[32mPASS[0m in 3.82s]
+[0m02:45:48.889968 [debug] [Thread-2 (]: Finished running node test.aov_analysis.unique_stg_orders_order_id.e3b841c71a
+[0m02:45:48.893478 [debug] [Thread-1 (]: Began running node model.aov_analysis.fct_order_analysis
+[0m02:45:48.896184 [info ] [Thread-1 (]: 6 of 6 START sql view model cymbal_pets.fct_order_analysis ..................... [RUN]
+[0m02:45:48.899772 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.aov_analysis.stg_order_items, now model.aov_analysis.fct_order_analysis)
+[0m02:45:48.902519 [debug] [Thread-1 (]: Began compiling node model.aov_analysis.fct_order_analysis
+[0m02:45:48.909153 [debug] [Thread-1 (]: Writing injected SQL for node "model.aov_analysis.fct_order_analysis"
+[0m02:45:48.911549 [debug] [Thread-1 (]: Began executing node model.aov_analysis.fct_order_analysis
+[0m02:45:48.917992 [debug] [Thread-1 (]: Writing runtime sql for node "model.aov_analysis.fct_order_analysis"
+[0m02:45:48.921021 [debug] [Thread-1 (]: On model.aov_analysis.fct_order_analysis: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "aov_profile", "target_name": "dev", "node_id": "model.aov_analysis.fct_order_analysis"} */
+
+
+  create or replace view `gdgmedan2026`.`cymbal_pets`.`fct_order_analysis`
+  OPTIONS()
+  as -- models/marts/fct_order_analysis.sql
+WITH order_revenue AS (
+  SELECT
+    order_id,
+    SUM(quantity * price) AS order_revenue
+  FROM `gdgmedan2026`.`cymbal_pets`.`stg_order_items`
+  GROUP BY order_id
+),
+
+orders AS (
+  SELECT
+    order_id,
+    DATE_TRUNC(order_date, MONTH) AS month,
+    channel
+  FROM `gdgmedan2026`.`cymbal_pets`.`stg_orders`
+)
+SELECT
+  o.month,
+  o.channel,
+  SUM(or_rev.order_revenue) AS total_revenue,
+  COUNT(DISTINCT o.order_id) AS total_orders,
+  SAFE_DIVIDE(SUM(or_rev.order_revenue), COUNT(DISTINCT o.order_id)) AS aov
+FROM orders o
+JOIN order_revenue or_rev USING (order_id)
+GROUP BY month, channel
+ORDER BY month, channel;
+
+
+[0m02:45:48.922371 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m02:45:50.545849 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=gdgmedan2026&j=bq:US:467e519c-549e-4b43-97c1-53af07f3b7b2&page=queryresults
+[0m02:45:51.238548 [debug] [Thread-1 (]: SQL status: OK in 0.691 seconds
+[0m02:45:51.247671 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9eefd264-42ed-4646-9f14-23f0132dfc8e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6E132C100>]}
+[0m02:45:51.250077 [info ] [Thread-1 (]: 6 of 6 OK created sql view model cymbal_pets.fct_order_analysis ................ [[32mCREATE VIEW (0 processed)[0m in 2.35s]
+[0m02:45:51.252562 [debug] [Thread-1 (]: Finished running node model.aov_analysis.fct_order_analysis
+[0m02:45:51.257443 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m02:45:51.259777 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m02:45:51.260782 [debug] [MainThread]: Connection 'list_gdgmedan2026' was properly closed.
+[0m02:45:51.261629 [debug] [MainThread]: Connection 'list_gdgmedan2026_cymbal_pets' was properly closed.
+[0m02:45:51.262495 [debug] [MainThread]: Connection 'test.aov_analysis.unique_stg_orders_order_id.e3b841c71a' was properly closed.
+[0m02:45:51.263327 [debug] [MainThread]: Connection 'model.aov_analysis.fct_order_analysis' was properly closed.
+[0m02:45:51.264180 [debug] [MainThread]: Connection 'test.aov_analysis.not_null_stg_order_items_order_id.2063801f96' was properly closed.
+[0m02:45:51.265115 [debug] [MainThread]: Connection 'test.aov_analysis.not_null_stg_orders_order_id.81cfe2fe64' was properly closed.
+[0m02:45:51.266994 [info ] [MainThread]: 
+[0m02:45:51.269082 [info ] [MainThread]: Finished running 3 data tests, 3 view models in 0 hours 0 minutes and 18.07 seconds (18.07s).
+[0m02:45:51.275338 [debug] [MainThread]: Command end result
+[0m02:45:51.398675 [debug] [MainThread]: Wrote artifact WritableManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\manifest.json
+[0m02:45:51.405341 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\semantic_manifest.json
+[0m02:45:51.413359 [debug] [MainThread]: Wrote artifact OsiDocument to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\osi_document.json
+[0m02:45:51.433299 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\Gilang\kelas\Google\GDG2026\agentic-data-labs\dbt\target\run_results.json
+[0m02:45:51.434172 [info ] [MainThread]: 
+[0m02:45:51.435545 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m02:45:51.436777 [info ] [MainThread]: 
+[0m02:45:51.438018 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=6
+[0m02:45:51.441090 [debug] [MainThread]: Command `dbt build` succeeded at 02:45:51.440745 after 25.73 seconds
+[0m02:45:51.442059 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6E1AA0690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6E114F410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6E1237F50>]}
+[0m02:45:51.443020 [debug] [MainThread]: Flushing usage events
+[0m02:45:53.689730 [debug] [MainThread]: An error was encountered while trying to flush usage events
